@@ -1,4 +1,5 @@
 """Accessible, script-free navigation for long self-contained reports."""
+
 import re
 from functools import wraps
 from html import escape, unescape
@@ -65,58 +66,56 @@ details>summary{break-after:avoid}
 
 """
 
+
 def enhance_html(markup: str) -> str:
     """Keep the original report and its CSP; add safe heading links and table semantics."""
     if 'class="report-index"' in markup:
         return markup
-    used = set(re.findall(r'\bid=[\"\']([^\"\']+)', markup))
+    used = set(re.findall(r"\bid=[\"\']([^\"\']+)", markup))
     links = []
+
     def heading(match):
         attrs, content = match.groups()
-        existing = re.search(r'\bid=[\"\']([^\"\']+)', attrs)
+        existing = re.search(r"\bid=[\"\']([^\"\']+)", attrs)
         if existing:
             anchor = unescape(existing.group(1))
         else:
             n = len(links) + 1
-            anchor = f'report-section-{n}'
+            anchor = f"report-section-{n}"
             while anchor in used:
                 n += 1
-                anchor = f'report-section-{n}'
+                anchor = f"report-section-{n}"
             used.add(anchor)
             attrs += f' id="{anchor}"'
-        label = ' '.join(unescape(re.sub(r'<[^>]+>', '', content)).split())
+        label = " ".join(unescape(re.sub(r"<[^>]+>", "", content)).split())
         if label:
             links.append((anchor, label))
-        return f'<h2{attrs}>{content}</h2>'
-    markup = re.sub(r'<h2\b([^>]*)>([\s\S]*?)</h2>', heading, markup, flags=re.I)
+        return f"<h2{attrs}>{content}</h2>"
+
+    markup = re.sub(r"<h2\b([^>]*)>([\s\S]*?)</h2>", heading, markup, flags=re.I)
     if not links:
         return markup
-    nav = (
-        '<a class="report-skip" href="#'
-        + escape(links[0][0], quote=True) + '">Skip to results</a>'
-    )
-    nav += (
-        '<details class="report-index" open><summary>On this page</summary>'
-        '<nav class="report-index-links" aria-label="Report sections">'
-    )
-    nav += ''.join(
-        f'<a href="#{escape(anchor, quote=True)}">{escape(label)}</a>'
-        for anchor, label in links
-    )
-    nav += '</nav></details>'
-    markup = re.sub(r'(<body\b[^>]*>)', lambda m: m.group(1) + nav, markup, count=1, flags=re.I)
-    markup = markup.replace('</head>', '<style>' + CSS + '</style></head>', 1)
+    nav = '<a class="report-skip" href="#' + escape(links[0][0], quote=True) + '">Skip to results</a>'
+    nav += '<details class="report-index" open><summary>On this page</summary><nav class="report-index-links" aria-label="Report sections">'
+    nav += "".join(f'<a href="#{escape(anchor, quote=True)}">{escape(label)}</a>' for anchor, label in links)
+    nav += "</nav></details>"
+    markup = re.sub(r"(<body\b[^>]*>)", lambda m: m.group(1) + nav, markup, count=1, flags=re.I)
+    markup = markup.replace("</head>", "<style>" + CSS + "</style></head>", 1)
+
     def header_cell(match):
         attrs = match.group(1)
-        scope = ' scope="col"' if 'scope=' not in attrs else ''
-        return '<th' + attrs + scope + '>'
-    markup = re.sub(r'<th(?!ead)\b([^>]*)>', header_cell, markup)
+        scope = ' scope="col"' if "scope=" not in attrs else ""
+        return "<th" + attrs + scope + ">"
+
+    markup = re.sub(r"<th(?!ead)\b([^>]*)>", header_cell, markup)
     return markup
 
 
 def enhance_report(function):
     """Preserve the renderer's name and signature for public library callers."""
+
     @wraps(function)
     def wrapped(*args, **kwargs):
         return enhance_html(function(*args, **kwargs))
+
     return wrapped
