@@ -79,8 +79,8 @@ The top of the Markdown digest (`pulse demo --stdout md`), the file you commit o
 
 **Lumenote Pulse**, 30-day edition, Nov 5 – Dec 5, 2026
 
-Lumenote came up 80 times in 30 days, most often on Reddit; the conversation peaked on Dec 2 with
-“Lumenote 3.0 is out and the encrypted sync is fantastic”.
+Lumenote came up 80 times in 30 days, most often on Reddit. Busiest day: Dec 2, 6 mentions, mostly negative.
+Top story: “Lumenote 3.0 is out and the encrypted sync is fantastic”.
 
 | Mentions | Positive | Negative | App Store | Competitor moves |
 |---:|---:|---:|---:|---:|

@@ -216,6 +216,15 @@ def peak(d: Digest, days: list[Day]) -> tuple[int, Item | None]:
     return idx, lead
 
 
+MOOD_PHRASE = {"positive": "mostly positive", "negative": "mostly negative", "even": "evenly split"}
+
+
+def peak_head(d: Digest, day: Day) -> str:
+    """ "Dec 2, 6 mentions, mostly negative": the busiest bucket with its count and mood (matches the chart dot)."""
+    when = short_date(day.start) if bucket_days(d) == 1 else f"Week of {short_date(day.start)}"
+    return f"{when}, {day.total} mention{'s' if day.total != 1 else ''}, {MOOD_PHRASE[day.mood]}"
+
+
 def source_order(d: Digest) -> list[str]:
     """Sources by mention count (biggest first); this is also the stacking order, bottom up."""
     return list(d.stats["by_source"])
@@ -231,13 +240,11 @@ def lede(d: Digest) -> str:
     where = f", most often on {source_name(order[0])}" if order else ""
     days = daily(d)
     idx, lead = peak(d, days)
-    text = f"{d.product} came up {n} time{'s' if n != 1 else ''} in {d.window_days} days{where}"
+    text = f"{d.product} came up {n} time{'s' if n != 1 else ''} in {d.window_days} days{where}."
     if idx >= 0 and lead is not None:
-        when = short_date(days[idx].start)
-        if bucket_days(d) > 1:
-            when = f"the week of {when}"
-        text += f"; the conversation peaked on {when} with \u201c{truncate(lead.title, 80)}\u201d"
-    return text + "."
+        busiest = "Busiest day" if bucket_days(d) == 1 else "Busiest week"
+        text += f" {busiest}: {peak_head(d, days[idx])}. Top story: \u201c{truncate(lead.title, 80)}\u201d."
+    return text
 
 
 def rating_text(d: Digest) -> str:

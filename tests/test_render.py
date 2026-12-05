@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 
 from helpers import NOW, cfg, item
 from productpulse import engine
-from productpulse.render import daily, finding, lede, peak, svg, terminal, textfit
+from productpulse.render import daily, finding, lede, peak, peak_head, svg, terminal, textfit
 from productpulse.render import html as html_r
 from productpulse.render import markdown as md
 from test_outputs import evil_digest, fixture_digest
@@ -32,7 +32,19 @@ class TestFinding(unittest.TestCase):
         self.assertEqual(finding(d), "Lumenote came up 1 time in 30 days")
 
     def test_lede_names_peak_story(self):
-        self.assertIn("peaked on Dec 2", lede(fixture_digest()))
+        self.assertIn("Busiest day: Dec 2, 6 mentions, mostly negative. Top story:", lede(fixture_digest()))
+
+
+class TestPeakNote(unittest.TestCase):
+    def test_annotation_mood_matches_chart_dot(self):
+        d = fixture_digest()
+        days = daily(d)
+        idx, _ = peak(d, days)
+        head = peak_head(d, days[idx])
+        self.assertEqual(head, "Dec 2, 6 mentions, mostly negative")
+        self.assertEqual(days[idx].mood, "negative")
+        for out in (html_r.render(d), svg.render(d), md.render(d)):
+            self.assertIn(head, out)
 
 
 class TestDaily(unittest.TestCase):

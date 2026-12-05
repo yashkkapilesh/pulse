@@ -24,6 +24,7 @@ from productpulse.render import (
     lede,
     notable_reviews,
     peak,
+    peak_head,
     period,
     rating_text,
     safe_url,
@@ -268,9 +269,9 @@ def chart(d: Digest) -> str:
         for s in order
     ]
     legend += [
-        '<li><span class="dot pos"></span>More positive than negative</li>',
-        '<li><span class="dot neg"></span>More negative</li>',
-        '<li><span class="dot even"></span>Even</li>',
+        '<li><span class="dot pos"></span>Mostly positive day</li>',
+        '<li><span class="dot neg"></span>Mostly negative day</li>',
+        '<li><span class="dot even"></span>Evenly split</li>',
     ]
     out.append(f'<ul class="legend" aria-label="Legend">{"".join(legend)}</ul>')
     peak_txt = ""
@@ -282,7 +283,7 @@ def chart(d: Digest) -> str:
     for v in range(0, top + 1, stepv):
         pct = v / top * 100
         cls = "gl base" if v == 0 else "gl"
-        label = "" if v == 0 else f"<i>{v}</i>"
+        label = f"<i>{v}</i>"
         out.append(f'<span class="{cls}" style="bottom:{pct:.2f}%">{label}</span>')
     out.append("</div>")
     out.append(f'<div class="bars" style="--n:{n}">')
@@ -308,10 +309,9 @@ def chart(d: Digest) -> str:
         pos = f"right:calc((100% - {GUTTER}px) * {1 - frac:.4f})" if end else f"left:{x}"
         bar_frac = days[idx].total / top
         leader_top = 44
-        label = short_date(days[idx].start) if step == 1 else f"Week of {short_date(days[idx].start)}"
         out.append(
             f'<p class="note{" end" if end else ""}" style="{pos};max-width:min(52ch,{room})">'
-            f"<strong>{e(label)}, {days[idx].total} mentions.</strong> Led by “{e(truncate(lead.title, 90))}”</p>"
+            f"<strong>{e(peak_head(d, days[idx]))}.</strong> Top story: “{e(truncate(lead.title, 90))}”</p>"
         )
         out.append(
             f'<span class="leader" style="left:{x};top:{leader_top}px;height:max(0px,calc(var(--plot) - var(--bars) * {bar_frac:.4f} - {leader_top + 18}px))"></span>'

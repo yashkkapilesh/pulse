@@ -17,6 +17,7 @@ from productpulse.render import (
     daily,
     finding,
     peak,
+    peak_head,
     period,
     short_date,
     source_name,
@@ -156,7 +157,7 @@ def _chart(d: Digest, *, x0: float, x1: float, top: float, base: float, order: l
     slot = (x1 - x0) / n
     bw = max(1.0, slot * 0.72)
     mx = max((x.total for x in days), default=0)
-    zone = 44  # room above the tallest bar for the annotation
+    zone = 72  # room above the tallest bar for the annotation
     plot_h = base - top - zone
     rank = {s: i for i, s in enumerate(order)}
     other = rank.get("__other", len(SHADES) - 1)
@@ -192,8 +193,7 @@ def _chart(d: Digest, *, x0: float, x1: float, top: float, base: float, order: l
         day = days[idx]
         cx = x0 + idx * slot + slot / 2
         bar_top = base - day.total / mx * plot_h - 2 * r - 8
-        when = short_date(day.start) if step == 1 else f"week of {short_date(day.start)}"
-        note = f"{when}: “{lead.title}”"
+        note = f"{peak_head(d, day)}. Top story: “{lead.title}”"
         ty = top + 16
         right_room, left_room = x1 - cx + 4, cx - x0 + 4
         if right_room >= left_room:
@@ -202,6 +202,6 @@ def _chart(d: Digest, *, x0: float, x1: float, top: float, base: float, order: l
         else:
             txt = ellipsize(note, left_room, 17, 600)
             out.append(_text(cx + 4, ty, txt, 17, 600, anchor="end"))
-        if bar_top > ty + 10:
-            out.append(f'<rect x="{_n(cx - 0.5)}" y="{ty + 8}" width="1" height="{_n(bar_top - ty - 8)}" fill="{INK}"/>')
+        if bar_top > ty + 12:
+            out.append(f'<rect x="{_n(cx - 0.75)}" y="{ty + 8}" width="1.5" height="{_n(bar_top - ty - 8)}" fill="{INK}"/>')
     return out

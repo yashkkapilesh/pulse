@@ -24,6 +24,7 @@ from productpulse.render import (
     lede,
     notable_reviews,
     peak,
+    peak_head,
     period,
     rating_text,
     safe_url,
@@ -128,8 +129,8 @@ def render(d: Digest) -> str:
         w("")
         if idx >= 0:
             busiest = days[idx]
-            when = short_date(busiest.start) if step == 1 else f"the week of {short_date(busiest.start)}"
-            msg = f"One bar per {unit}. The busiest {unit} was {when}, with {_plural(busiest.total, 'mention')}"
+            label = "Busiest day" if step == 1 else "Busiest week"
+            msg = f"One bar per {unit}. {label}: {peak_head(d, busiest)}"
             msg += f" ({busiest.positive} positive, {busiest.negative} negative)."
             w(msg)
             w("")
