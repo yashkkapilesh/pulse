@@ -284,6 +284,31 @@ Small, local-first, open-source tools for product people:
 - [spec-bridge](https://github.com/yashkkapilesh/spec-bridge): compiles a PRD into GitHub Spec Kit / OpenSpec specs with EARS criteria and a gap report
 - [receipts](https://github.com/yashkkapilesh/receipts): an evidence-graded PRD: every claim tagged Evidence / Assumption / Opinion and linked to its source
 - [edge-oracle](https://github.com/yashkkapilesh/edge-oracle): the unhappy-path generator: turns a user story into a ranked edge-case matrix and Gherkin
+- [rice-calibrate](https://github.com/yashkkapilesh/rice-calibrate): a forecasting score for PMs
+- [hippo-detector](https://github.com/yashkkapilesh/hippo-detector): roadmap provenance for PMs and product ops: tags every roadmap item by where it came from (customer evidence, product data, exec request, competitor parity, tech debt, unknown) with a confidence and the reason, then prints your Roadmap DNA: '38% HiPPO'
+- [roadmap-timemachine](https://github.com/yashkkapilesh/roadmap-timemachine): churn analytics for roadmaps
+- [statusd](https://github.com/yashkkapilesh/statusd): cross-tool status diffs for PMs and TPMs
+- [trace-graph](https://github.com/yashkkapilesh/trace-graph): why does this feature exist?
+- [premortem](https://github.com/yashkkapilesh/premortem): A red-team panel for product bets
+- [spec-drift](https://github.com/yashkkapilesh/spec-drift): did we build what we specified?
+- [decision-ledger](https://github.com/yashkkapilesh/decision-ledger): product decisions vanish into Slack
+- [meeting-receipt](https://github.com/yashkkapilesh/meeting-receipt): the cost and outcome of every meeting
+- [launch-gate](https://github.com/yashkkapilesh/launch-gate): launch readiness in CI
+- [alignment-radar](https://github.com/yashkkapilesh/alignment-radar): do we actually agree?
+- [exec-lens](https://github.com/yashkkapilesh/exec-lens): read any PRD or spec through three lenses: a 3-line exec brief, a sales FAQ and a legal/risk view, each line linked to its source paragraph
+- [ab-sanity](https://github.com/yashkkapilesh/ab-sanity): would your A/B test survive a stats reviewer?
+- [metric-tree](https://github.com/yashkkapilesh/metric-tree): north-star decomposition for PMs
+- [post-launch-review](https://github.com/yashkkapilesh/post-launch-review): the post-launch review nobody runs, in one command
+- [track-audit](https://github.com/yashkkapilesh/track-audit): tracking plan vs code
+- [uat-runner](https://github.com/yashkkapilesh/uat-runner): from acceptance criteria to a recorded UAT run
+- [screen2process](https://github.com/yashkkapilesh/screen2process): as-is processes from screen recordings and click logs
+- [rules-archaeologist](https://github.com/yashkkapilesh/rules-archaeologist): business rules dug out of legacy code
+- [change-impact](https://github.com/yashkkapilesh/change-impact): diff two versions of a BRD or PRD and see which Jira/Linear stories, tests and API endpoints the change reaches
+- [pm-wrapped](https://github.com/yashkkapilesh/pm-wrapped): your year in product as eight bold story cards
+- [pm-bench](https://github.com/yashkkapilesh/pm-bench): an open benchmark of LLMs on real PM work: 100 tasks across PRD critique, prioritisation, synthesis faithfulness, metric reasoning and requirement quality
+- [product-sense-daily](https://github.com/yashkkapilesh/product-sense-daily): A daily product-sense puzzle for PMs
+- [pm-interview-gym](https://github.com/yashkkapilesh/pm-interview-gym): mock PM interviews scored like a boxing judge
+- [product-md](https://github.com/yashkkapilesh/product-md): product.md: an open standard for a /product/ folder (product, personas, metrics, strategy, decisions) that every agent and PM tool can read
 
 If pulse saves you a Monday morning, a star on GitHub helps other PMs find it. Thank you!
 
