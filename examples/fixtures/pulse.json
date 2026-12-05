@@ -1,0 +1,75 @@
+{
+ "product": "Lumenote",
+ "keywords": [
+  "lumenote"
+ ],
+ "exclude": [
+  "lumenote cosmetics"
+ ],
+ "window_days": 30,
+ "half_life_days": 7,
+ "sources": [
+  "hackernews",
+  "reddit",
+  "appstore",
+  "github_releases",
+  "feeds"
+ ],
+ "apps": [
+  {
+   "id": "1600000001",
+   "country": "us",
+   "name": "Lumenote"
+  }
+ ],
+ "subreddits": [
+  "lumenote",
+  "productivity"
+ ],
+ "feeds": [
+  {
+   "url": "https://alerts.example.com/feeds/lumenote.atom",
+   "name": "Web alerts"
+  }
+ ],
+ "competitors": [
+  {
+   "name": "Inkroot",
+   "keywords": [
+    "inkroot"
+   ],
+   "github": [
+    "inkroot-app/inkroot"
+   ],
+   "feeds": []
+  },
+  {
+   "name": "Notefold",
+   "keywords": [
+    "notefold"
+   ],
+   "github": [],
+   "feeds": [
+    "https://notefold.example.com/changelog.rss"
+   ]
+  },
+  {
+   "name": "Scribblebay",
+   "keywords": [
+    "scribblebay"
+   ],
+   "github": [
+    "scribblebay/scribblebay"
+   ],
+   "feeds": [
+    "https://scribblebay.example.com/blog/atom.xml"
+   ]
+  }
+ ],
+ "top_n": 10,
+ "theme_stopwords": [
+  "notes",
+  "note",
+  "notebook"
+ ]
+}

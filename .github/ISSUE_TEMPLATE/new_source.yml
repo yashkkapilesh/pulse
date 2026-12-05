@@ -1,0 +1,29 @@
+name: New source
+description: Propose (or volunteer to build) a new place pulse should listen
+labels: [new-source]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Source name
+      placeholder: e.g. Google Play reviews, Mastodon, Bluesky, Product Hunt, G2
+    validations:
+      required: true
+  - type: textarea
+    id: api
+    attributes:
+      label: How can it be read?
+      description: Public endpoint / RSS / API docs link. Does it need a key? What are the rate limits and terms of use?
+    validations:
+      required: true
+  - type: textarea
+    id: mapping
+    attributes:
+      label: Engagement signals
+      description: Which fields map to points / comments / rating / created date?
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to implement this (see CONTRIBUTING.md "Adding a source")

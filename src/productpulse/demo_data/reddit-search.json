@@ -1,0 +1,328 @@
+{
+ "kind": "Listing",
+ "data": {
+  "after": null,
+  "children": [
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a01",
+     "subreddit": "productivity",
+     "title": "Lumenote 3.0 is out and the encrypted sync is fantastic",
+     "selftext": "Been waiting for this. Setup took two minutes and sync across my phone and laptop is instant.",
+     "score": 842,
+     "num_comments": 213,
+     "created_utc": 1796252400.0,
+     "author": "redditor_1h2a01",
+     "permalink": "/r/productivity/comments/1h2a01/lumenote_3_0_is_out_and_the_encrypted_sy/",
+     "url": "https://www.reddit.com/r/productivity/comments/1h2a01/lumenote_3_0_is_out_and_the_encrypted_sy/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a02",
+     "subreddit": "selfhosted",
+     "title": "Lumenote open-sourced its sync protocol – can we self-host now?",
+     "selftext": "Read the spec. Looks like we could run our own relay.",
+     "score": 615,
+     "num_comments": 158,
+     "created_utc": 1794286800.0,
+     "author": "redditor_1h2a02",
+     "permalink": "/r/selfhosted/comments/1h2a02/lumenote_open_sourced_its_sync_protocol/",
+     "url": "https://lumenote.example.com/blog/open-protocol",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a03",
+     "subreddit": "apple",
+     "title": "Lumenote vs Apple Notes for a student?",
+     "selftext": "Need something simple for lectures. Is Lumenote worth the subscription?",
+     "score": 122,
+     "num_comments": 87,
+     "created_utc": 1795921200.0,
+     "author": "redditor_1h2a03",
+     "permalink": "/r/apple/comments/1h2a03/lumenote_vs_apple_notes_for_a_student/",
+     "url": "https://www.reddit.com/r/apple/comments/1h2a03/lumenote_vs_apple_notes_for_a_student/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a04",
+     "subreddit": "productivity",
+     "title": "Lumenote price hike is a joke",
+     "selftext": "Team plan went up 40% with zero notice. Looking at alternatives. Frustrating.",
+     "score": 534,
+     "num_comments": 296,
+     "created_utc": 1795417200.0,
+     "author": "redditor_1h2a04",
+     "permalink": "/r/productivity/comments/1h2a04/lumenote_price_hike_is_a_joke/",
+     "url": "https://www.reddit.com/r/productivity/comments/1h2a04/lumenote_price_hike_is_a_joke/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a05",
+     "subreddit": "ObsidianMD",
+     "title": "Migrated 4,000 notes from Lumenote, here's what I learned",
+     "selftext": "Lumenote export was clean markdown, but attachments needed manual fixing.",
+     "score": 301,
+     "num_comments": 94,
+     "created_utc": 1795651200.0,
+     "author": "redditor_1h2a05",
+     "permalink": "/r/ObsidianMD/comments/1h2a05/migrated_4_000_notes_from_lumenote_here/",
+     "url": "https://www.reddit.com/r/ObsidianMD/comments/1h2a05/migrated_4_000_notes_from_lumenote_here/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a06",
+     "subreddit": "PKMS",
+     "title": "Lumenote's new AI summary is actually good",
+     "selftext": "I was skeptical but the meeting summaries save me 30 minutes a day.",
+     "score": 187,
+     "num_comments": 45,
+     "created_utc": 1795140000.0,
+     "author": "redditor_1h2a06",
+     "permalink": "/r/PKMS/comments/1h2a06/lumenote_s_new_ai_summary_is_actually_go/",
+     "url": "https://www.reddit.com/r/PKMS/comments/1h2a06/lumenote_s_new_ai_summary_is_actually_go/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a07",
+     "subreddit": "androidapps",
+     "title": "Lumenote Android app keeps crashing after update",
+     "selftext": "Anyone else? Crashes on launch since 3.0.1. Lost a draft too.",
+     "score": 96,
+     "num_comments": 71,
+     "created_utc": 1796184000.0,
+     "author": "redditor_1h2a07",
+     "permalink": "/r/androidapps/comments/1h2a07/lumenote_android_app_keeps_crashing_afte/",
+     "url": "https://www.reddit.com/r/androidapps/comments/1h2a07/lumenote_android_app_keeps_crashing_afte/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a08",
+     "subreddit": "productivity",
+     "title": "Is anyone else finding Lumenote slow with big vaults?",
+     "selftext": "Search takes 5+ seconds with 10k notes. Otherwise love it.",
+     "score": 143,
+     "num_comments": 66,
+     "created_utc": 1795597200.0,
+     "author": "redditor_1h2a08",
+     "permalink": "/r/productivity/comments/1h2a08/is_anyone_else_finding_lumenote_slow_wit/",
+     "url": "https://www.reddit.com/r/productivity/comments/1h2a08/is_anyone_else_finding_lumenote_slow_wit/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a09",
+     "subreddit": "startups",
+     "title": "We replaced Confluence with Lumenote for a 12-person startup",
+     "selftext": "Clean, fast, and the team actually uses it. Recommend.",
+     "score": 211,
+     "num_comments": 58,
+     "created_utc": 1794891600.0,
+     "author": "redditor_1h2a09",
+     "permalink": "/r/startups/comments/1h2a09/we_replaced_confluence_with_lumenote_for/",
+     "url": "https://www.reddit.com/r/startups/comments/1h2a09/we_replaced_confluence_with_lumenote_for/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a10",
+     "subreddit": "MacApps",
+     "title": "Lumenote is the most polished notes app on macOS right now",
+     "selftext": "The design and keyboard shortcuts are excellent.",
+     "score": 176,
+     "num_comments": 39,
+     "created_utc": 1794618000.0,
+     "author": "redditor_1h2a10",
+     "permalink": "/r/MacApps/comments/1h2a10/lumenote_is_the_most_polished_notes_app/",
+     "url": "https://www.reddit.com/r/MacApps/comments/1h2a10/lumenote_is_the_most_polished_notes_app/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a11",
+     "subreddit": "PKMS",
+     "title": "Feature request thread: what's missing from Lumenote?",
+     "selftext": "I'd love a proper calendar integration and better tables.",
+     "score": 88,
+     "num_comments": 132,
+     "created_utc": 1795856400.0,
+     "author": "redditor_1h2a11",
+     "permalink": "/r/PKMS/comments/1h2a11/feature_request_thread_what_s_missing_fr/",
+     "url": "https://www.reddit.com/r/PKMS/comments/1h2a11/feature_request_thread_what_s_missing_fr/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a12",
+     "subreddit": "privacy",
+     "title": "Lumenote end-to-end encryption audit results",
+     "selftext": "Third-party audit found no critical issues. Good to see.",
+     "score": 254,
+     "num_comments": 47,
+     "created_utc": 1794697200.0,
+     "author": "redditor_1h2a12",
+     "permalink": "/r/privacy/comments/1h2a12/lumenote_end_to_end_encryption_audit_res/",
+     "url": "https://www.reddit.com/r/privacy/comments/1h2a12/lumenote_end_to_end_encryption_audit_res/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a13",
+     "subreddit": "productivity",
+     "title": "Lumenote support refunded me in an hour",
+     "selftext": "Accidentally bought the annual plan twice. Support was helpful and fast.",
+     "score": 67,
+     "num_comments": 12,
+     "created_utc": 1795222800.0,
+     "author": "redditor_1h2a13",
+     "permalink": "/r/productivity/comments/1h2a13/lumenote_support_refunded_me_in_an_hour/",
+     "url": "https://www.reddit.com/r/productivity/comments/1h2a13/lumenote_support_refunded_me_in_an_hour/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a14",
+     "subreddit": "iphone",
+     "title": "Lumenote widget broken on iOS 20?",
+     "selftext": "Widget shows a blank square. Annoying bug.",
+     "score": 41,
+     "num_comments": 19,
+     "created_utc": 1796083200.0,
+     "author": "redditor_1h2a14",
+     "permalink": "/r/iphone/comments/1h2a14/lumenote_widget_broken_on_ios_20/",
+     "url": "https://www.reddit.com/r/iphone/comments/1h2a14/lumenote_widget_broken_on_ios_20/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a15",
+     "subreddit": "productivity",
+     "title": "Lumenote 3.0 is out and the encrypted sync is fantastic!",
+     "selftext": "Cross-post.",
+     "score": 12,
+     "num_comments": 3,
+     "created_utc": 1796281200.0,
+     "author": "redditor_1h2a15",
+     "permalink": "/r/productivity/comments/1h2a15/lumenote_3_0_is_out_and_the_encrypted_sy/",
+     "url": "https://www.reddit.com/r/productivity/comments/1h2a15/lumenote_3_0_is_out_and_the_encrypted_sy/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a16",
+     "subreddit": "SkincareAddiction",
+     "title": "Lumenote Cosmetics night cream review",
+     "selftext": "Not the notes app. Lumenote cosmetics makes a great moisturizer.",
+     "score": 33,
+     "num_comments": 8,
+     "created_utc": 1796000400.0,
+     "author": "redditor_1h2a16",
+     "permalink": "/r/SkincareAddiction/comments/1h2a16/lumenote_cosmetics_night_cream_review/",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1h2a16/lumenote_cosmetics_night_cream_review/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a17",
+     "subreddit": "notetaking",
+     "title": "Lumenote offline mode saved me on a 12-hour flight",
+     "selftext": "Edited all flight, synced perfectly on landing.",
+     "score": 58,
+     "num_comments": 14,
+     "created_utc": 1794456000.0,
+     "author": "redditor_1h2a17",
+     "permalink": "/r/notetaking/comments/1h2a17/lumenote_offline_mode_saved_me_on_a_12_h/",
+     "url": "https://www.reddit.com/r/notetaking/comments/1h2a17/lumenote_offline_mode_saved_me_on_a_12_h/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a18",
+     "subreddit": "productivity",
+     "title": "Lumenote for ADHD: my setup",
+     "selftext": "Daily notes plus the quick capture widget changed everything. Highly recommend.",
+     "score": 312,
+     "num_comments": 77,
+     "created_utc": 1794096000.0,
+     "author": "redditor_1h2a18",
+     "permalink": "/r/productivity/comments/1h2a18/lumenote_for_adhd_my_setup/",
+     "url": "https://www.reddit.com/r/productivity/comments/1h2a18/lumenote_for_adhd_my_setup/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a19",
+     "subreddit": "notetaking",
+     "title": "Lumenote onboarding is confusing",
+     "selftext": "Took me 20 minutes to figure out workspaces vs vaults. Confusing.",
+     "score": 29,
+     "num_comments": 22,
+     "created_utc": 1795503600.0,
+     "author": "redditor_1h2a19",
+     "permalink": "/r/notetaking/comments/1h2a19/lumenote_onboarding_is_confusing/",
+     "url": "https://www.reddit.com/r/notetaking/comments/1h2a19/lumenote_onboarding_is_confusing/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h2a20",
+     "subreddit": "productivity",
+     "title": "Lumenote 2.9 thoughts",
+     "selftext": "Older post",
+     "score": 80,
+     "num_comments": 20,
+     "created_utc": 1792566000.0,
+     "author": "redditor_1h2a20",
+     "permalink": "/r/productivity/comments/1h2a20/lumenote_2_9_thoughts/",
+     "url": "https://www.reddit.com/r/productivity/comments/1h2a20/lumenote_2_9_thoughts/",
+     "over_18": false
+    }
+   }
+  ]
+ }
+}

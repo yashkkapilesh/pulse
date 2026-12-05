@@ -1,0 +1,3033 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "pulse",
+    "version": "0.1.0"
+  },
+  "product": "Lumenote",
+  "generated_at": "2026-12-05T09:00:00Z",
+  "window": {
+    "start": "2026-11-05T09:00:00Z",
+    "end": "2026-12-05T09:00:00Z",
+    "days": 30
+  },
+  "headline": "80 mentions · 48% positive · 3.7★ avg · 11 competitor moves",
+  "summary": "Lumenote was mentioned 80 times in the last 30 days (48% positive, 25% negative). Most of the conversation happened on Reddit (32). The biggest theme was Design & UX (17 mentions, mostly positive). App Store reviews averaged 3.7★ across 26 reviews. Competitors shipped 11 updates (Notefold, Scribblebay, Inkroot). Top mention: “Show HN: Lumenote 3.0 – local-first notes with end-to-end encrypted sync”.",
+  "summary_source": "template",
+  "stats": {
+    "mentions": 80,
+    "positive": 38,
+    "negative": 20,
+    "neutral": 22,
+    "positive_pct": 48,
+    "negative_pct": 25,
+    "neutral_pct": 28,
+    "by_source": {
+      "reddit": 32,
+      "appstore": 26,
+      "hackernews": 20,
+      "feeds": 2
+    },
+    "reviews": 26,
+    "avg_rating": 3.69,
+    "rating_histogram": {
+      "5": 12,
+      "4": 5,
+      "3": 2,
+      "2": 3,
+      "1": 4
+    },
+    "total_points": 6523,
+    "total_comments": 2977,
+    "competitor_moves": 11,
+    "by_competitor": {
+      "Notefold": 4,
+      "Scribblebay": 4,
+      "Inkroot": 3
+    },
+    "top_title": "Show HN: Lumenote 3.0 – local-first notes with end-to-end encrypted sync",
+    "top_url": "https://news.ycombinator.com/item?id=46100000",
+    "dropped": {
+      "duplicate": 6,
+      "excluded": 1,
+      "irrelevant": 1,
+      "outside_window": 6
+    },
+    "top_n": 10
+  },
+  "themes": [
+    {
+      "name": "Design & UX",
+      "count": 17,
+      "positive": 15,
+      "negative": 2,
+      "neutral": 0,
+      "examples": [
+        "reddit:1h2a05",
+        "appstore:1600000001-11000000000",
+        "reddit:1h2a19"
+      ],
+      "keywords": [
+        "clean",
+        "design",
+        "beautiful",
+        "confusing"
+      ]
+    },
+    {
+      "name": "Performance",
+      "count": 16,
+      "positive": 10,
+      "negative": 3,
+      "neutral": 3,
+      "examples": [
+        "reddit:1h3b11",
+        "reddit:1h4c01",
+        "reddit:1h3b06"
+      ],
+      "keywords": [
+        "fast",
+        "slow",
+        "battery",
+        "laggy"
+      ]
+    },
+    {
+      "name": "Sync & offline",
+      "count": 15,
+      "positive": 7,
+      "negative": 4,
+      "neutral": 4,
+      "examples": [
+        "hackernews:46100000",
+        "reddit:1h2a01",
+        "hackernews:46099452"
+      ],
+      "keywords": [
+        "sync",
+        "offline",
+        "conflict",
+        "synced"
+      ]
+    },
+    {
+      "name": "Integrations & export",
+      "count": 13,
+      "positive": 7,
+      "negative": 1,
+      "neutral": 5,
+      "examples": [
+        "reddit:1h2a11",
+        "reddit:1h2a05",
+        "reddit:1h4c01"
+      ],
+      "keywords": [
+        "export",
+        "markdown",
+        "calendar",
+        "integration"
+      ]
+    },
+    {
+      "name": "Feature requests",
+      "count": 11,
+      "positive": 5,
+      "negative": 4,
+      "neutral": 2,
+      "examples": [
+        "reddit:1h2a11",
+        "appstore:1600000001-11000007919",
+        "appstore:1600000001-11000023757"
+      ],
+      "keywords": [
+        "feature",
+        "features",
+        "please",
+        "wish"
+      ]
+    },
+    {
+      "name": "Bugs & reliability",
+      "count": 10,
+      "positive": 0,
+      "negative": 9,
+      "neutral": 1,
+      "examples": [
+        "reddit:1h2a07",
+        "reddit:1h3b01",
+        "reddit:1h2a14"
+      ],
+      "keywords": [
+        "lost",
+        "broken",
+        "crashes",
+        "crashing"
+      ]
+    },
+    {
+      "name": "Pricing & plans",
+      "count": 9,
+      "positive": 2,
+      "negative": 4,
+      "neutral": 3,
+      "examples": [
+        "reddit:1h2a03",
+        "hackernews:46098493",
+        "appstore:1600000001-11000023757"
+      ],
+      "keywords": [
+        "price",
+        "plan",
+        "expensive",
+        "lifetime"
+      ]
+    },
+    {
+      "name": "“team”",
+      "count": 6,
+      "positive": 2,
+      "negative": 1,
+      "neutral": 3,
+      "examples": [
+        "reddit:1h3b01",
+        "hackernews:46099041",
+        "hackernews:46098493"
+      ],
+      "keywords": [
+        "team"
+      ]
+    },
+    {
+      "name": "Privacy & security",
+      "count": 5,
+      "positive": 2,
+      "negative": 0,
+      "neutral": 3,
+      "examples": [
+        "hackernews:46100000",
+        "reddit:1h2a01",
+        "appstore:1600000001-11000015838"
+      ],
+      "keywords": [
+        "encryption",
+        "encrypted",
+        "privacy"
+      ]
+    },
+    {
+      "name": "“mode”",
+      "count": 5,
+      "positive": 4,
+      "negative": 0,
+      "neutral": 1,
+      "examples": [
+        "appstore:1600000001-11000071271",
+        "hackernews:46099863",
+        "reddit:1h2a17"
+      ],
+      "keywords": [
+        "mode"
+      ]
+    },
+    {
+      "name": "AI features",
+      "count": 4,
+      "positive": 4,
+      "negative": 0,
+      "neutral": 0,
+      "examples": [
+        "reddit:1h2a06",
+        "appstore:1600000001-11000118785",
+        "hackernews:46098082"
+      ],
+      "keywords": [
+        "summary",
+        "summarize"
+      ]
+    },
+    {
+      "name": "“vaults”",
+      "count": 4,
+      "positive": 0,
+      "negative": 2,
+      "neutral": 2,
+      "examples": [
+        "reddit:1h2a08",
+        "reddit:1h2a19",
+        "hackernews:46099589"
+      ],
+      "keywords": [
+        "vaults"
+      ]
+    },
+    {
+      "name": "Support",
+      "count": 3,
+      "positive": 3,
+      "negative": 0,
+      "neutral": 0,
+      "examples": [
+        "reddit:1h2a13",
+        "appstore:1600000001-11000095028",
+        "hackernews:46098904"
+      ],
+      "keywords": [
+        "support",
+        "replied",
+        "refunded"
+      ]
+    }
+  ],
+  "mentions": [
+    {
+      "source": "hackernews",
+      "id": "46100000",
+      "title": "Show HN: Lumenote 3.0 – local-first notes with end-to-end encrypted sync",
+      "url": "https://news.ycombinator.com/item?id=46100000",
+      "created": "2026-12-03T09:00:00Z",
+      "kind": "mention",
+      "text": "",
+      "author": "hnuser00",
+      "link": "https://lumenote.example.com/blog/lumenote-3",
+      "points": 412,
+      "comments": 187,
+      "rating": null,
+      "competitor": null,
+      "channel": "story",
+      "targeted": false,
+      "score": 113.2293,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 7.6682,
+        "recency": 0.8203,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Sync & offline",
+        "Privacy & security"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a01",
+      "title": "Lumenote 3.0 is out and the encrypted sync is fantastic",
+      "url": "https://www.reddit.com/r/productivity/comments/1h2a01/lumenote_3_0_is_out_and_the_encrypted_sy/",
+      "created": "2026-12-02T23:00:00Z",
+      "kind": "mention",
+      "text": "Been waiting for this. Setup took two minutes and sync across my phone and laptop is instant.",
+      "author": "redditor_1h2a01",
+      "link": "",
+      "points": 854,
+      "comments": 216,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/productivity",
+      "targeted": false,
+      "score": 96.3514,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 8.1601,
+        "recency": 0.7872,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.7071,
+      "themes": [
+        "Sync & offline",
+        "Privacy & security"
+      ],
+      "also_seen": [
+        "https://www.reddit.com/r/productivity/comments/1h2a15/lumenote_3_0_is_out_and_the_encrypted_sy/"
+      ]
+    },
+    {
+      "source": "hackernews",
+      "id": "46099452",
+      "title": "Lumenote's sync engine: how we built conflict-free offline editing",
+      "url": "https://news.ycombinator.com/item?id=46099452",
+      "created": "2026-11-30T05:00:00Z",
+      "kind": "mention",
+      "text": "",
+      "author": "hnuser04",
+      "link": "https://lumenote.example.com/blog/sync-engine",
+      "points": 233,
+      "comments": 64,
+      "rating": null,
+      "competitor": null,
+      "channel": "story",
+      "targeted": false,
+      "score": 74.3715,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 6.8916,
+        "recency": 0.5995,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Sync & offline"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a07",
+      "title": "Lumenote Android app keeps crashing after update",
+      "url": "https://www.reddit.com/r/androidapps/comments/1h2a07/lumenote_android_app_keeps_crashing_afte/",
+      "created": "2026-12-02T04:00:00Z",
+      "kind": "mention",
+      "text": "Anyone else? Crashes on launch since 3.0.1. Lost a draft too.",
+      "author": "redditor_1h2a07",
+      "link": "",
+      "points": 96,
+      "comments": 71,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/androidapps",
+      "targeted": false,
+      "score": 70.7061,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.4765,
+        "recency": 0.7278,
+        "relevance": 1.5
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Bugs & reliability"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a03",
+      "title": "Lumenote vs Apple Notes for a student?",
+      "url": "https://www.reddit.com/r/apple/comments/1h2a03/lumenote_vs_apple_notes_for_a_student/",
+      "created": "2026-11-29T03:00:00Z",
+      "kind": "mention",
+      "text": "Need something simple for lectures. Is Lumenote worth the subscription?",
+      "author": "redditor_1h2a03",
+      "link": "",
+      "points": 122,
+      "comments": 87,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/apple",
+      "targeted": false,
+      "score": 63.0855,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.6937,
+        "recency": 0.5385,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Pricing & plans"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b01",
+      "title": "3.0 megathread: share your feedback",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b01/3_0_megathread_share_your_feedback/",
+      "created": "2026-12-03T00:00:00Z",
+      "kind": "mention",
+      "text": "Post bugs and praise here. The team is reading.",
+      "author": "redditor_1h3b01",
+      "link": "",
+      "points": 156,
+      "comments": 289,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 60.0719,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 7.5999,
+        "recency": 0.7904,
+        "relevance": 1.0
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Bugs & reliability",
+        "“team”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46099041",
+      "title": "Ask HN: Lumenote vs Inkroot vs Notefold for a research team?",
+      "url": "https://news.ycombinator.com/item?id=46099041",
+      "created": "2026-11-27T09:00:00Z",
+      "kind": "mention",
+      "text": "",
+      "author": "hnuser07",
+      "link": "",
+      "points": 96,
+      "comments": 141,
+      "rating": null,
+      "competitor": null,
+      "channel": "story",
+      "targeted": false,
+      "score": 56.5514,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 6.9375,
+        "recency": 0.4529,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "“team”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a14",
+      "title": "Lumenote widget broken on iOS 20?",
+      "url": "https://www.reddit.com/r/iphone/comments/1h2a14/lumenote_widget_broken_on_ios_20/",
+      "created": "2026-12-01T00:00:00Z",
+      "kind": "mention",
+      "text": "Widget shows a blank square. Annoying bug.",
+      "author": "redditor_1h2a14",
+      "link": "",
+      "points": 41,
+      "comments": 19,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/iphone",
+      "targeted": false,
+      "score": 52.3472,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.382,
+        "recency": 0.6484,
+        "relevance": 1.5
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Bugs & reliability"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a11",
+      "title": "Feature request thread: what's missing from Lumenote?",
+      "url": "https://www.reddit.com/r/PKMS/comments/1h2a11/feature_request_thread_what_s_missing_fr/",
+      "created": "2026-11-28T09:00:00Z",
+      "kind": "mention",
+      "text": "I'd love a proper calendar integration and better tables.",
+      "author": "redditor_1h2a11",
+      "link": "",
+      "points": 88,
+      "comments": 132,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/PKMS",
+      "targeted": false,
+      "score": 51.4985,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.8665,
+        "recency": 0.5,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.75,
+      "themes": [
+        "Feature requests",
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a05",
+      "title": "Migrated 4,000 notes from Lumenote, here's what I learned",
+      "url": "https://www.reddit.com/r/ObsidianMD/comments/1h2a05/migrated_4_000_notes_from_lumenote_here/",
+      "created": "2026-11-26T00:00:00Z",
+      "kind": "mention",
+      "text": "Lumenote export was clean markdown, but attachments needed manual fixing.",
+      "author": "redditor_1h2a05",
+      "link": "",
+      "points": 301,
+      "comments": 94,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/ObsidianMD",
+      "targeted": false,
+      "score": 49.7586,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 7.1944,
+        "recency": 0.3952,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.7071,
+      "themes": [
+        "Design & UX",
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b11",
+      "title": "The new quick capture is so fast",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b11/the_new_quick_capture_is_so_fast/",
+      "created": "2026-12-04T07:00:00Z",
+      "kind": "mention",
+      "text": "Opens instantly from the lock screen. Great work.",
+      "author": "redditor_1h3b11",
+      "link": "",
+      "points": 66,
+      "comments": 8,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 48.6764,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.4188,
+        "recency": 0.8983,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Performance"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000007919",
+      "title": "Crashes constantly since update",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-12-04T15:00:00Z",
+      "kind": "review",
+      "text": "App crashes when opening any note with images. Lost work twice. Please fix.",
+      "author": "reviewer01",
+      "link": "",
+      "points": 22,
+      "comments": 0,
+      "rating": 1,
+      "competitor": null,
+      "channel": "App Store US · v3.0.2",
+      "targeted": true,
+      "score": 43.872,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 4.2958,
+        "recency": 0.9284,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Bugs & reliability",
+        "Feature requests"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h4c01",
+      "title": "Switched from Notefold to Lumenote, no regrets",
+      "url": "https://www.reddit.com/r/productivity/comments/1h4c01/switched_from_notefold_to_lumenote_no_re/",
+      "created": "2026-11-27T23:00:00Z",
+      "kind": "mention",
+      "text": "Faster, cleaner and the markdown export is great.",
+      "author": "redditor_1h4c01",
+      "link": "",
+      "points": 95,
+      "comments": 33,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/productivity",
+      "targeted": false,
+      "score": 43.8116,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.0876,
+        "recency": 0.4798,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Performance",
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b06",
+      "title": "Battery drain on Android since 3.0",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b06/battery_drain_on_android_since_3_0/",
+      "created": "2026-12-02T03:00:00Z",
+      "kind": "mention",
+      "text": "Phone drains 20% overnight with the app in background.",
+      "author": "redditor_1h3b06",
+      "link": "",
+      "points": 52,
+      "comments": 28,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 41.2526,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.6913,
+        "recency": 0.7248,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Performance"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000000000",
+      "title": "Best notes app I've used",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-12-04T16:00:00Z",
+      "kind": "review",
+      "text": "Fast, beautiful and the sync just works. Worth every penny.",
+      "author": "reviewer00",
+      "link": "",
+      "points": 14,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v3.0.2",
+      "targeted": true,
+      "score": 40.4498,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.9444,
+        "recency": 0.9323,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Performance",
+        "Sync & offline",
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46098493",
+      "title": "Lumenote raises prices for team plans",
+      "url": "https://news.ycombinator.com/item?id=46098493",
+      "created": "2026-11-23T05:00:00Z",
+      "kind": "mention",
+      "text": "",
+      "author": "hnuser11",
+      "link": "https://techpress.example.com/lumenote-pricing",
+      "points": 141,
+      "comments": 203,
+      "rating": null,
+      "competitor": null,
+      "channel": "story",
+      "targeted": false,
+      "score": 39.423,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 7.3063,
+        "recency": 0.2998,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Pricing & plans",
+        "“team”"
+      ],
+      "also_seen": [
+        "https://techpress.example.com/lumenote-pricing"
+      ]
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b02",
+      "title": "Sync conflict lost my edits",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b02/sync_conflict_lost_my_edits/",
+      "created": "2026-12-01T05:00:00Z",
+      "kind": "mention",
+      "text": "Edited the same note on two devices and one version vanished. Is there a history view?",
+      "author": "redditor_1h3b02",
+      "link": "",
+      "points": 74,
+      "comments": 31,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 39.1864,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.92,
+        "recency": 0.6619,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.7071,
+      "themes": [
+        "Bugs & reliability",
+        "Sync & offline"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000023757",
+      "title": "Too expensive now",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-12-02T13:00:00Z",
+      "kind": "review",
+      "text": "Love the app but the new pricing is too expensive for students. Please add a student plan.",
+      "author": "reviewer03",
+      "link": "",
+      "points": 31,
+      "comments": 0,
+      "rating": 2,
+      "competitor": null,
+      "channel": "App Store US · v3.0.1",
+      "targeted": true,
+      "score": 37.6094,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 4.5264,
+        "recency": 0.7554,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.5,
+      "themes": [
+        "Pricing & plans",
+        "Feature requests"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a08",
+      "title": "Is anyone else finding Lumenote slow with big vaults?",
+      "url": "https://www.reddit.com/r/productivity/comments/1h2a08/is_anyone_else_finding_lumenote_slow_wit/",
+      "created": "2026-11-25T09:00:00Z",
+      "kind": "mention",
+      "text": "Search takes 5+ seconds with 10k notes. Otherwise love it.",
+      "author": "redditor_1h2a08",
+      "link": "",
+      "points": 143,
+      "comments": 66,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/productivity",
+      "targeted": false,
+      "score": 36.892,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.6204,
+        "recency": 0.3715,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.2887,
+      "themes": [
+        "Performance",
+        "“vaults”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a04",
+      "title": "Lumenote price hike is a joke",
+      "url": "https://www.reddit.com/r/productivity/comments/1h2a04/lumenote_price_hike_is_a_joke/",
+      "created": "2026-11-23T07:00:00Z",
+      "kind": "mention",
+      "text": "Team plan went up 40% with zero notice. Looking at alternatives. Frustrating.",
+      "author": "redditor_1h2a04",
+      "link": "",
+      "points": 534,
+      "comments": 296,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/productivity",
+      "targeted": false,
+      "score": 36.3937,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 8.0273,
+        "recency": 0.3022,
+        "relevance": 1.5
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.7071,
+      "themes": [
+        "Pricing & plans",
+        "“team”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000015838",
+      "title": "Encryption + sync = perfect",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-12-03T14:00:00Z",
+      "kind": "review",
+      "text": "Finally a notes app that respects privacy and is still easy to use.",
+      "author": "reviewer02",
+      "link": "",
+      "points": 9,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v3.0.1",
+      "targeted": true,
+      "score": 33.5222,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.6391,
+        "recency": 0.8374,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Sync & offline",
+        "Privacy & security"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a19",
+      "title": "Lumenote onboarding is confusing",
+      "url": "https://www.reddit.com/r/notetaking/comments/1h2a19/lumenote_onboarding_is_confusing/",
+      "created": "2026-11-24T07:00:00Z",
+      "kind": "mention",
+      "text": "Took me 20 minutes to figure out workspaces vs vaults. Confusing.",
+      "author": "redditor_1h2a19",
+      "link": "",
+      "points": 29,
+      "comments": 22,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/notetaking",
+      "targeted": false,
+      "score": 26.5503,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.3041,
+        "recency": 0.3337,
+        "relevance": 1.5
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Design & UX",
+        "“vaults”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000031676",
+      "title": "Great but search is slow",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-12-02T12:00:00Z",
+      "kind": "review",
+      "text": "Everything is great except search with lots of notes is slow.",
+      "author": "reviewer04",
+      "link": "",
+      "points": 6,
+      "comments": 0,
+      "rating": 4,
+      "competitor": null,
+      "channel": "App Store US · v3.0.1",
+      "targeted": true,
+      "score": 26.4563,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.1972,
+        "recency": 0.7523,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "themes": [
+        "Performance"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b03",
+      "title": "My minimalist dark theme setup",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b03/my_minimalist_dark_theme_setup/",
+      "created": "2026-11-27T03:00:00Z",
+      "kind": "mention",
+      "text": "Sharing my clean setup with the new theme engine. Love how it looks.",
+      "author": "redditor_1h3b03",
+      "link": "",
+      "points": 98,
+      "comments": 17,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 26.0229,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.8903,
+        "recency": 0.4418,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b09",
+      "title": "Export to PDF broken for long notes",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b09/export_to_pdf_broken_for_long_notes/",
+      "created": "2026-11-29T00:00:00Z",
+      "kind": "mention",
+      "text": "Pages get cut off. Bug report filed.",
+      "author": "redditor_1h3b09",
+      "link": "",
+      "points": 27,
+      "comments": 9,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 25.6846,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 4.8286,
+        "recency": 0.5319,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Bugs & reliability",
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000047514",
+      "title": "Widget broken",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-30T10:00:00Z",
+      "kind": "review",
+      "text": "Home screen widget is blank after the update. Annoying.",
+      "author": "reviewer06",
+      "link": "",
+      "points": 8,
+      "comments": 0,
+      "rating": 1,
+      "competitor": null,
+      "channel": "App Store US · v3.0.0",
+      "targeted": true,
+      "score": 24.0003,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.5649,
+        "recency": 0.612,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Bugs & reliability"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000039595",
+      "title": "Replaced three apps",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-12-01T11:00:00Z",
+      "kind": "review",
+      "text": "Notes, tasks and journal in one clean interface. Love it.",
+      "author": "reviewer05",
+      "link": "",
+      "points": 4,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v3.0.1",
+      "targeted": true,
+      "score": 23.8634,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.1972,
+        "recency": 0.6785,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a06",
+      "title": "Lumenote's new AI summary is actually good",
+      "url": "https://www.reddit.com/r/PKMS/comments/1h2a06/lumenote_s_new_ai_summary_is_actually_go/",
+      "created": "2026-11-20T02:00:00Z",
+      "kind": "mention",
+      "text": "I was skeptical but the meeting summaries save me 30 minutes a day.",
+      "author": "redditor_1h2a06",
+      "link": "",
+      "points": 187,
+      "comments": 45,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/PKMS",
+      "targeted": false,
+      "score": 21.8696,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.6276,
+        "recency": 0.22,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.7071,
+      "themes": [
+        "AI features"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000055433",
+      "title": "Quick capture is a game-changer",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-30T09:00:00Z",
+      "kind": "review",
+      "text": "Capture from the lock screen is incredibly fast.",
+      "author": "reviewer07",
+      "link": "",
+      "points": 3,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v3.0.0",
+      "targeted": true,
+      "score": 20.6463,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.0794,
+        "recency": 0.6095,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Performance"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a13",
+      "title": "Lumenote support refunded me in an hour",
+      "url": "https://www.reddit.com/r/productivity/comments/1h2a13/lumenote_support_refunded_me_in_an_hour/",
+      "created": "2026-11-21T01:00:00Z",
+      "kind": "mention",
+      "text": "Accidentally bought the annual plan twice. Support was helpful and fast.",
+      "author": "redditor_1h2a13",
+      "link": "",
+      "points": 67,
+      "comments": 12,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/productivity",
+      "targeted": false,
+      "score": 20.0344,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.5218,
+        "recency": 0.2419,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Pricing & plans",
+        "Performance",
+        "Support"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b04",
+      "title": "Please add a lifetime plan",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b04/please_add_a_lifetime_plan/",
+      "created": "2026-11-23T08:00:00Z",
+      "kind": "mention",
+      "text": "Subscriptions everywhere. Would pay for a lifetime license.",
+      "author": "redditor_1h3b04",
+      "link": "",
+      "points": 133,
+      "comments": 64,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 19.9348,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.5683,
+        "recency": 0.3035,
+        "relevance": 1.0
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Pricing & plans",
+        "Feature requests"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b12",
+      "title": "Sync stuck at 99%",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b12/sync_stuck_at_99/",
+      "created": "2026-11-25T23:00:00Z",
+      "kind": "mention",
+      "text": "Restarting fixes it but it's annoying.",
+      "author": "redditor_1h3b12",
+      "link": "",
+      "points": 19,
+      "comments": 12,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 18.83,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 4.7842,
+        "recency": 0.3936,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.7071,
+      "themes": [
+        "Sync & offline"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46097945",
+      "title": "Building a plugin for Lumenote in an afternoon",
+      "url": "https://news.ycombinator.com/item?id=46097945",
+      "created": "2026-11-18T08:00:00Z",
+      "kind": "mention",
+      "text": "",
+      "author": "hnuser15",
+      "link": "https://devblog.example.org/lumenote-plugin",
+      "points": 58,
+      "comments": 22,
+      "rating": null,
+      "competitor": null,
+      "channel": "story",
+      "targeted": false,
+      "score": 18.7621,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 5.6347,
+        "recency": 0.185,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000071271",
+      "title": "Dark mode heaven",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-28T16:00:00Z",
+      "kind": "review",
+      "text": "The new themes are gorgeous and the app feels snappy.",
+      "author": "reviewer09",
+      "link": "",
+      "points": 5,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v3.0.0",
+      "targeted": true,
+      "score": 18.6965,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.3026,
+        "recency": 0.5147,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Performance",
+        "Design & UX",
+        "“mode”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000087109",
+      "title": "Lost a note in sync conflict",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-26T14:00:00Z",
+      "kind": "review",
+      "text": "Edited on phone and laptop, one version disappeared. Scary.",
+      "author": "reviewer11",
+      "link": "",
+      "points": 17,
+      "comments": 0,
+      "rating": 2,
+      "competitor": null,
+      "channel": "App Store US · v2.9.4",
+      "targeted": true,
+      "score": 18.4039,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.9957,
+        "recency": 0.4187,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.7071,
+      "themes": [
+        "Bugs & reliability",
+        "Sync & offline"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46099863",
+      "title": "I switched from Inkroot to Lumenote last month. Sync is fast and the offline mode actually works. The export…",
+      "url": "https://news.ycombinator.com/item?id=46099863",
+      "created": "2026-12-03T08:00:00Z",
+      "kind": "mention",
+      "text": "I switched from Inkroot to Lumenote last month. Sync is fast and the offline mode actually works. The export to plain markdown is the killer feature for me.",
+      "author": "hnuser01",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 17.1561,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.817,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Performance",
+        "Sync & offline",
+        "Feature requests",
+        "Integrations & export",
+        "“mode”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46099726",
+      "title": "Lumenote looks nice but the subscription price feels expensive for a notes app. I wish there was a lifetime p…",
+      "url": "https://news.ycombinator.com/item?id=46099726",
+      "created": "2026-12-03T07:00:00Z",
+      "kind": "mention",
+      "text": "Lumenote looks nice but the subscription price feels expensive for a notes app. I wish there was a lifetime plan.",
+      "author": "hnuser02",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 17.0855,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.8136,
+        "relevance": 1.75
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Pricing & plans",
+        "Feature requests"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a09",
+      "title": "We replaced Confluence with Lumenote for a 12-person startup",
+      "url": "https://www.reddit.com/r/startups/comments/1h2a09/we_replaced_confluence_with_lumenote_for/",
+      "created": "2026-11-17T05:00:00Z",
+      "kind": "mention",
+      "text": "Clean, fast, and the team actually uses it. Recommend.",
+      "author": "redditor_1h2a09",
+      "link": "",
+      "points": 211,
+      "comments": 58,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/startups",
+      "targeted": false,
+      "score": 16.862,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.793,
+        "recency": 0.1655,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Performance",
+        "Design & UX",
+        "“team”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h4c02",
+      "title": "Lumenote templates for weekly reviews",
+      "url": "https://www.reddit.com/r/productivity/comments/1h4c02/lumenote_templates_for_weekly_reviews/",
+      "created": "2026-11-18T02:00:00Z",
+      "kind": "mention",
+      "text": "Here are mine, free to copy.",
+      "author": "redditor_1h4c02",
+      "link": "",
+      "points": 128,
+      "comments": 21,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/productivity",
+      "targeted": false,
+      "score": 16.625,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.1417,
+        "recency": 0.1805,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b05",
+      "title": "Calendar integration is finally here?",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b05/calendar_integration_is_finally_here/",
+      "created": "2026-11-22T09:00:00Z",
+      "kind": "mention",
+      "text": "Saw it in the beta. Huge if true.",
+      "author": "redditor_1h3b05",
+      "link": "",
+      "points": 61,
+      "comments": 22,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 15.6324,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.6634,
+        "recency": 0.276,
+        "relevance": 1.0
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46099589",
+      "title": "Been using Lumenote for two years. The new encryption is great, but search on large vaults is still slow.",
+      "url": "https://news.ycombinator.com/item?id=46099589",
+      "created": "2026-12-02T06:00:00Z",
+      "kind": "mention",
+      "text": "Been using Lumenote for two years. The new encryption is great, but search on large vaults is still slow.",
+      "author": "hnuser03",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 15.411,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.7339,
+        "relevance": 1.75
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Performance",
+        "Privacy & security",
+        "“vaults”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000110866",
+      "title": "Price increase",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-23T11:00:00Z",
+      "kind": "review",
+      "text": "Raised the price 40% with no new features for me. Cancelling.",
+      "author": "reviewer14",
+      "link": "",
+      "points": 26,
+      "comments": 0,
+      "rating": 1,
+      "competitor": null,
+      "channel": "App Store US · v2.9.4",
+      "targeted": true,
+      "score": 14.9872,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 4.434,
+        "recency": 0.3073,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.75,
+      "themes": [
+        "Pricing & plans",
+        "Feature requests"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000095028",
+      "title": "Support is amazing",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-25T13:00:00Z",
+      "kind": "review",
+      "text": "Had a billing issue and support fixed it in an hour. Thank you!",
+      "author": "reviewer12",
+      "link": "",
+      "points": 7,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v2.9.4",
+      "targeted": true,
+      "score": 14.478,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.4849,
+        "recency": 0.3777,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Support"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a12",
+      "title": "Lumenote end-to-end encryption audit results",
+      "url": "https://www.reddit.com/r/privacy/comments/1h2a12/lumenote_end_to_end_encryption_audit_res/",
+      "created": "2026-11-14T23:00:00Z",
+      "kind": "mention",
+      "text": "Third-party audit found no critical issues. Good to see.",
+      "author": "redditor_1h2a12",
+      "link": "",
+      "points": 254,
+      "comments": 47,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/privacy",
+      "targeted": false,
+      "score": 13.6176,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.8551,
+        "recency": 0.1324,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Privacy & security"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000063352",
+      "title": "Good, with some bugs",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-29T08:00:00Z",
+      "kind": "review",
+      "text": "Mostly works. Occasional sync glitch on iPad.",
+      "author": "reviewer08",
+      "link": "",
+      "points": 2,
+      "comments": 0,
+      "rating": 3,
+      "competitor": null,
+      "channel": "App Store US · v3.0.0",
+      "targeted": true,
+      "score": 12.6913,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 2.0986,
+        "recency": 0.5498,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.5,
+      "themes": [
+        "Bugs & reliability",
+        "Sync & offline"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46099315",
+      "title": "Great write-up. Lumenote's approach to conflict resolution is clean and the docs are excellent.",
+      "url": "https://news.ycombinator.com/item?id=46099315",
+      "created": "2026-11-30T04:00:00Z",
+      "kind": "mention",
+      "text": "Great write-up. Lumenote's approach to conflict resolution is clean and the docs are excellent.",
+      "author": "hnuser05",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 12.5383,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.5971,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Sync & offline",
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000079190",
+      "title": "Solid upgrade",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-27T15:00:00Z",
+      "kind": "review",
+      "text": "3.0 is a solid upgrade. Would love calendar integration.",
+      "author": "reviewer10",
+      "link": "",
+      "points": 1,
+      "comments": 0,
+      "rating": 4,
+      "competitor": null,
+      "channel": "App Store US · v3.0.0",
+      "targeted": true,
+      "score": 12.1852,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 2.3863,
+        "recency": 0.4642,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000102947",
+      "title": "Perfect for research",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-24T12:00:00Z",
+      "kind": "review",
+      "text": "Tags, backlinks and markdown export. Highly recommend for grad students.",
+      "author": "reviewer13",
+      "link": "",
+      "points": 4,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v2.9.4",
+      "targeted": true,
+      "score": 11.981,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.1972,
+        "recency": 0.3407,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a10",
+      "title": "Lumenote is the most polished notes app on macOS right now",
+      "url": "https://www.reddit.com/r/MacApps/comments/1h2a10/lumenote_is_the_most_polished_notes_app/",
+      "created": "2026-11-14T01:00:00Z",
+      "kind": "mention",
+      "text": "The design and keyboard shortcuts are excellent.",
+      "author": "redditor_1h2a10",
+      "link": "",
+      "points": 176,
+      "comments": 39,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/MacApps",
+      "targeted": false,
+      "score": 11.8667,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 6.5413,
+        "recency": 0.1209,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b07",
+      "title": "Tables plugin is amazing",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b07/tables_plugin_is_amazing/",
+      "created": "2026-11-19T07:00:00Z",
+      "kind": "mention",
+      "text": "Whoever built the tables plugin: thank you.",
+      "author": "redditor_1h3b07",
+      "link": "",
+      "points": 87,
+      "comments": 11,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 11.5947,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.7005,
+        "recency": 0.2034,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46099178",
+      "title": "Not sure why anyone would pay for Lumenote when plain text files exist, but the design is beautiful.",
+      "url": "https://news.ycombinator.com/item?id=46099178",
+      "created": "2026-11-29T03:00:00Z",
+      "kind": "mention",
+      "text": "Not sure why anyone would pay for Lumenote when plain text files exist, but the design is beautiful.",
+      "author": "hnuser06",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 11.3095,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.5385,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a02",
+      "title": "Lumenote open-sourced its sync protocol – can we self-host now?",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1h2a02/lumenote_open_sourced_its_sync_protocol/",
+      "created": "2026-11-10T05:00:00Z",
+      "kind": "mention",
+      "text": "Read the spec. Looks like we could run our own relay.",
+      "author": "redditor_1h2a02",
+      "link": "https://lumenote.example.com/blog/open-protocol",
+      "points": 802,
+      "comments": 234,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/selfhosted",
+      "targeted": false,
+      "score": 10.1122,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 8.1476,
+        "recency": 0.0827,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Sync & offline"
+      ],
+      "also_seen": [
+        "https://news.ycombinator.com/item?id=46097534"
+      ]
+    },
+    {
+      "source": "reddit",
+      "id": "1h4c03",
+      "title": "What's your notes stack in 2026?",
+      "url": "https://www.reddit.com/r/productivity/comments/1h4c03/what_s_your_notes_stack_in_2026/",
+      "created": "2026-11-13T06:00:00Z",
+      "kind": "mention",
+      "text": "Mine is Lumenote plus a paper notebook.",
+      "author": "redditor_1h4c03",
+      "link": "",
+      "points": 64,
+      "comments": 210,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/productivity",
+      "targeted": false,
+      "score": 10.0419,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 7.1841,
+        "recency": 0.1118,
+        "relevance": 1.25
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46098904",
+      "title": "We moved our 40-person team to Lumenote. The shared workspaces are solid and support replied within hours.",
+      "url": "https://news.ycombinator.com/item?id=46098904",
+      "created": "2026-11-27T08:00:00Z",
+      "kind": "mention",
+      "text": "We moved our 40-person team to Lumenote. The shared workspaces are solid and support replied within hours.",
+      "author": "hnuser08",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 9.4709,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.451,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Support",
+        "“team”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46098767",
+      "title": "Lumenote kept crashing on our Linux machines with large attachments. We went back to Notefold.",
+      "url": "https://news.ycombinator.com/item?id=46098767",
+      "created": "2026-11-27T07:00:00Z",
+      "kind": "mention",
+      "text": "Lumenote kept crashing on our Linux machines with large attachments. We went back to Notefold.",
+      "author": "hnuser09",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 9.4319,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.4491,
+        "relevance": 1.75
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Bugs & reliability"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "feeds",
+      "id": "web-alerts-bbf41bb394",
+      "title": "The 7 best note-taking apps of 2026 (Lumenote tops the list)",
+      "url": "https://reviewsite.example.com/best-notes-apps-2026",
+      "created": "2026-12-01T09:00:00Z",
+      "kind": "mention",
+      "text": "Lumenote wins for its clean design and reliable offline sync; Inkroot is runner-up.",
+      "author": "",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "Web alerts",
+      "targeted": false,
+      "score": 9.4213,
+      "score_parts": {
+        "source_weight": 0.8,
+        "engagement": 1.0,
+        "recency": 0.673,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Sync & offline",
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000118785",
+      "title": "Love the AI summary",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-22T10:00:00Z",
+      "kind": "review",
+      "text": "AI summaries of meeting notes are surprisingly good.",
+      "author": "reviewer15",
+      "link": "",
+      "points": 3,
+      "comments": 0,
+      "rating": 4,
+      "competitor": null,
+      "channel": "App Store US · v2.9.4",
+      "targeted": true,
+      "score": 8.5115,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 2.7918,
+        "recency": 0.2772,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "AI features"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46098630",
+      "title": "Lumenote's markdown export is lossless, which is more than I can say for most apps.",
+      "url": "https://news.ycombinator.com/item?id=46098630",
+      "created": "2026-11-26T06:00:00Z",
+      "kind": "mention",
+      "text": "Lumenote's markdown export is lossless, which is more than I can say for most apps.",
+      "author": "hnuser10",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 8.5076,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.4051,
+        "relevance": 1.75
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b08",
+      "title": "How do you organize research notes?",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b08/how_do_you_organize_research_notes/",
+      "created": "2026-11-16T01:00:00Z",
+      "kind": "mention",
+      "text": "Looking for folder vs tag strategies.",
+      "author": "redditor_1h3b08",
+      "link": "",
+      "points": 34,
+      "comments": 41,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 8.4951,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.7622,
+        "recency": 0.1474,
+        "relevance": 1.0
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a17",
+      "title": "Lumenote offline mode saved me on a 12-hour flight",
+      "url": "https://www.reddit.com/r/notetaking/comments/1h2a17/lumenote_offline_mode_saved_me_on_a_12_h/",
+      "created": "2026-11-12T04:00:00Z",
+      "kind": "mention",
+      "text": "Edited all flight, synced perfectly on landing.",
+      "author": "redditor_1h2a17",
+      "link": "",
+      "points": 58,
+      "comments": 14,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/notetaking",
+      "targeted": false,
+      "score": 8.2356,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.4659,
+        "recency": 0.1004,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Sync & offline",
+        "“mode”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000126704",
+      "title": "Clean and intuitive",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-21T09:00:00Z",
+      "kind": "review",
+      "text": "Intuitive design, no clutter. Exactly what I wanted.",
+      "author": "reviewer16",
+      "link": "",
+      "points": 2,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v2.9.3",
+      "targeted": true,
+      "score": 8.1013,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 2.9459,
+        "recency": 0.25,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000142542",
+      "title": "Offline mode works",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-19T16:00:00Z",
+      "kind": "review",
+      "text": "Used it on a flight all day, synced perfectly after landing.",
+      "author": "reviewer18",
+      "link": "",
+      "points": 6,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v2.9.3",
+      "targeted": true,
+      "score": 7.89,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.3979,
+        "recency": 0.2111,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.75,
+      "themes": [
+        "Sync & offline",
+        "“mode”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h2a18",
+      "title": "Lumenote for ADHD: my setup",
+      "url": "https://www.reddit.com/r/productivity/comments/1h2a18/lumenote_for_adhd_my_setup/",
+      "created": "2026-11-08T00:00:00Z",
+      "kind": "mention",
+      "text": "Daily notes plus the quick capture widget changed everything. Highly recommend.",
+      "author": "redditor_1h2a18",
+      "link": "",
+      "points": 312,
+      "comments": 77,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/productivity",
+      "targeted": false,
+      "score": 7.1274,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 7.1463,
+        "recency": 0.0665,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.7071,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000150461",
+      "title": "Battery drain",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-17T15:00:00Z",
+      "kind": "review",
+      "text": "Draining my battery in the background. Uninstalling until fixed.",
+      "author": "reviewer19",
+      "link": "",
+      "points": 9,
+      "comments": 0,
+      "rating": 2,
+      "competitor": null,
+      "channel": "App Store US · v2.9.3",
+      "targeted": true,
+      "score": 6.6109,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.4849,
+        "recency": 0.1725,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.5,
+      "themes": [
+        "Performance"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46098356",
+      "title": "The Lumenote price increase is frustrating. 40% more for the same features is a hard sell.",
+      "url": "https://news.ycombinator.com/item?id=46098356",
+      "created": "2026-11-23T04:00:00Z",
+      "kind": "mention",
+      "text": "The Lumenote price increase is frustrating. 40% more for the same features is a hard sell.",
+      "author": "hnuser12",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 6.2691,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.2985,
+        "relevance": 1.75
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Pricing & plans",
+        "Feature requests"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46098219",
+      "title": "Honestly Lumenote is still cheaper than hiring someone to clean up our wiki. Happy to pay.",
+      "url": "https://news.ycombinator.com/item?id=46098219",
+      "created": "2026-11-23T03:00:00Z",
+      "kind": "mention",
+      "text": "Honestly Lumenote is still cheaper than hiring someone to clean up our wiki. Happy to pay.",
+      "author": "hnuser13",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 6.2433,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.2973,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000158380",
+      "title": "Beautiful app",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-16T14:00:00Z",
+      "kind": "review",
+      "text": "Polished, fast, reliable. Five stars.",
+      "author": "reviewer20",
+      "link": "",
+      "points": 1,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v2.9.3",
+      "targeted": true,
+      "score": 4.7769,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 2.7918,
+        "recency": 0.1556,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Performance",
+        "Design & UX"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46098082",
+      "title": "Lumenote's AI summarize feature is surprisingly useful for meeting notes.",
+      "url": "https://news.ycombinator.com/item?id=46098082",
+      "created": "2026-11-20T09:00:00Z",
+      "kind": "mention",
+      "text": "Lumenote's AI summarize feature is surprisingly useful for meeting notes.",
+      "author": "hnuser14",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 4.755,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.2264,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Feature requests",
+        "AI features"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000134623",
+      "title": "Onboarding confusing",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-20T08:00:00Z",
+      "kind": "review",
+      "text": "Workspaces vs vaults is confusing at first. Fine once you get it.",
+      "author": "reviewer17",
+      "link": "",
+      "points": 1,
+      "comments": 0,
+      "rating": 3,
+      "competitor": null,
+      "channel": "App Store US · v2.9.3",
+      "targeted": true,
+      "score": 4.1998,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 1.6931,
+        "recency": 0.2255,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Design & UX",
+        "“vaults”"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "reddit",
+      "id": "1h3b10",
+      "title": "Weekly tips thread",
+      "url": "https://www.reddit.com/r/lumenote/comments/1h3b10/weekly_tips_thread/",
+      "created": "2026-11-09T04:00:00Z",
+      "kind": "mention",
+      "text": "Share a tip!",
+      "author": "redditor_1h3b10",
+      "link": "",
+      "points": 22,
+      "comments": 35,
+      "rating": null,
+      "competitor": null,
+      "channel": "r/lumenote",
+      "targeted": true,
+      "score": 4.1291,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.5326,
+        "recency": 0.0746,
+        "relevance": 1.0
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000174218",
+      "title": "Worth it",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-13T12:00:00Z",
+      "kind": "review",
+      "text": "I resisted subscriptions but this one is worth it.",
+      "author": "reviewer22",
+      "link": "",
+      "points": 2,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v2.9.2",
+      "targeted": true,
+      "score": 3.7144,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 2.9459,
+        "recency": 0.1146,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000182137",
+      "title": "Login loop",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-11T11:00:00Z",
+      "kind": "review",
+      "text": "Stuck in a login loop after reinstalling. Useless until fixed.",
+      "author": "reviewer23",
+      "link": "",
+      "points": 5,
+      "comments": 0,
+      "rating": 1,
+      "competitor": null,
+      "channel": "App Store US · v2.9.2",
+      "targeted": true,
+      "score": 3.4019,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.3026,
+        "recency": 0.0936,
+        "relevance": 1.0
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.75,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000166299",
+      "title": "Very good",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-15T13:00:00Z",
+      "kind": "review",
+      "text": "Very good app, wish tables were easier.",
+      "author": "reviewer21",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": 4,
+      "competitor": null,
+      "channel": "App Store US · v2.9.3",
+      "targeted": true,
+      "score": 3.239,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 2.0986,
+        "recency": 0.1403,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Feature requests"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46097808",
+      "title": "The Lumenote plugin API is well documented. Built a calendar integration in a day.",
+      "url": "https://news.ycombinator.com/item?id=46097808",
+      "created": "2026-11-16T07:00:00Z",
+      "kind": "mention",
+      "text": "The Lumenote plugin API is well documented. Built a calendar integration in a day.",
+      "author": "hnuser16",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 3.1736,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.1511,
+        "relevance": 1.75
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "feeds",
+      "id": "web-alerts-4325da75cf",
+      "title": "Hands-on with Lumenote's AI summaries",
+      "url": "https://gadgets.example.net/lumenote-ai-hands-on",
+      "created": "2026-11-21T09:00:00Z",
+      "kind": "mention",
+      "text": "The AI summary feature is useful, though it occasionally misses action items.",
+      "author": "",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "Web alerts",
+      "targeted": false,
+      "score": 3.0,
+      "score_parts": {
+        "source_weight": 0.8,
+        "engagement": 1.0,
+        "recency": 0.25,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.7071,
+      "themes": [
+        "Feature requests",
+        "AI features"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000190056",
+      "title": "My second brain",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-09T10:00:00Z",
+      "kind": "review",
+      "text": "Love how fast I can find anything. Brilliant.",
+      "author": "reviewer24",
+      "link": "",
+      "points": 3,
+      "comments": 0,
+      "rating": 5,
+      "competitor": null,
+      "channel": "App Store US · v2.9.2",
+      "targeted": true,
+      "score": 2.5915,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 3.0794,
+        "recency": 0.0765,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Performance"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46097671",
+      "title": "Lumenote on iPad is laggy when you have more than a few thousand notes.",
+      "url": "https://news.ycombinator.com/item?id=46097671",
+      "created": "2026-11-13T06:00:00Z",
+      "kind": "mention",
+      "text": "Lumenote on iPad is laggy when you have more than a few thousand notes.",
+      "author": "hnuser17",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 2.3483,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.1118,
+        "relevance": 1.75
+      },
+      "sentiment": "negative",
+      "sentiment_score": -1.0,
+      "themes": [
+        "Performance"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "appstore",
+      "id": "1600000001-11000197975",
+      "title": "Nice export",
+      "url": "https://apps.apple.com/us/app/id1600000001?see-all=reviews",
+      "created": "2026-11-07T09:00:00Z",
+      "kind": "review",
+      "text": "Markdown export is clean. Good app overall.",
+      "author": "reviewer25",
+      "link": "",
+      "points": 1,
+      "comments": 0,
+      "rating": 4,
+      "competitor": null,
+      "channel": "App Store US · v2.9.2",
+      "targeted": true,
+      "score": 1.6406,
+      "score_parts": {
+        "source_weight": 1.1,
+        "engagement": 2.3863,
+        "recency": 0.0625,
+        "relevance": 1.0
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Design & UX",
+        "Integrations & export"
+      ],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46097397",
+      "title": "Respect to Lumenote for publishing the protocol spec. This is how you earn trust.",
+      "url": "https://news.ycombinator.com/item?id=46097397",
+      "created": "2026-11-09T04:00:00Z",
+      "kind": "mention",
+      "text": "Respect to Lumenote for publishing the protocol spec. This is how you earn trust.",
+      "author": "hnuser19",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 1.5673,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.0746,
+        "relevance": 1.75
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "hackernews",
+      "id": "46097260",
+      "title": "Lumenote dark mode is the best I have seen in a notes app.",
+      "url": "https://news.ycombinator.com/item?id=46097260",
+      "created": "2026-11-07T03:00:00Z",
+      "kind": "mention",
+      "text": "Lumenote dark mode is the best I have seen in a notes app.",
+      "author": "hnuser20",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": null,
+      "channel": "comment on “Show HN: Lumenote 3.0 – local-first notes with end-to-end e…”",
+      "targeted": false,
+      "score": 1.2804,
+      "score_parts": {
+        "source_weight": 1.2,
+        "engagement": 1.0,
+        "recency": 0.061,
+        "relevance": 1.75
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [
+        "Design & UX",
+        "“mode”"
+      ],
+      "also_seen": []
+    }
+  ],
+  "competitor_moves": [
+    {
+      "source": "github_releases",
+      "id": "inkroot-app/inkroot@v5.3.0-beta.1",
+      "title": "Inkroot v5.3.0 beta 1 (v5.3.0-beta.1)",
+      "url": "https://github.com/inkroot-app/inkroot/releases/tag/v5.3.0-beta.1",
+      "created": "2026-12-04T09:00:00Z",
+      "kind": "release",
+      "text": "- New AI writing assistant (beta)",
+      "author": "release-bot",
+      "link": "",
+      "points": 47,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Inkroot",
+      "channel": "inkroot-app/inkroot (pre-release)",
+      "targeted": true,
+      "score": 66.1794,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 4.8712,
+        "recency": 0.9057,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "github_releases",
+      "id": "scribblebay/scribblebay@2026.12.1",
+      "title": "Scribblebay 2026.12.1",
+      "url": "https://github.com/scribblebay/scribblebay/releases/tag/2026.12.1",
+      "created": "2026-12-03T09:00:00Z",
+      "kind": "release",
+      "text": "**Lifetime plan** is back for a limited time; plus offline mode for Android.",
+      "author": "release-bot",
+      "link": "",
+      "points": 64,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Scribblebay",
+      "channel": "scribblebay/scribblebay",
+      "targeted": true,
+      "score": 63.671,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.1744,
+        "recency": 0.8203,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": [
+        "https://github.com/scribblebay/scribblebay/releases/tag/2026.12.1"
+      ]
+    },
+    {
+      "source": "github_releases",
+      "id": "inkroot-app/inkroot@v5.2.0",
+      "title": "Inkroot v5.2.0",
+      "url": "https://github.com/inkroot-app/inkroot/releases/tag/v5.2.0",
+      "created": "2026-12-01T09:00:00Z",
+      "kind": "release",
+      "text": "## Highlights\n- Real-time collaboration for shared notebooks\n- 2x faster full-text search",
+      "author": "release-bot",
+      "link": "",
+      "points": 128,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Inkroot",
+      "channel": "inkroot-app/inkroot",
+      "targeted": true,
+      "score": 59.1504,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 5.8598,
+        "recency": 0.673,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 0.7071,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "github_releases",
+      "id": "inkroot-app/inkroot@v5.1.1",
+      "title": "Inkroot v5.1.1",
+      "url": "https://github.com/inkroot-app/inkroot/releases/tag/v5.1.1",
+      "created": "2026-11-22T09:00:00Z",
+      "kind": "release",
+      "text": "### Fixes\n- Fix crash when importing large PDFs",
+      "author": "release-bot",
+      "link": "",
+      "points": 21,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Inkroot",
+      "channel": "inkroot-app/inkroot",
+      "targeted": true,
+      "score": 16.9383,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 4.091,
+        "recency": 0.276,
+        "relevance": 1.5
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.7071,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "github_releases",
+      "id": "scribblebay/scribblebay@2026.11.3",
+      "title": "Scribblebay 2026.11.3",
+      "url": "https://github.com/scribblebay/scribblebay/releases/tag/2026.11.3",
+      "created": "2026-11-19T09:00:00Z",
+      "kind": "release",
+      "text": "- Markdown import from Lumenote and Notefold\n- Bug fixes",
+      "author": "release-bot",
+      "link": "",
+      "points": 33,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Scribblebay",
+      "channel": "scribblebay/scribblebay",
+      "targeted": true,
+      "score": 13.9243,
+      "score_parts": {
+        "source_weight": 1.0,
+        "engagement": 4.5264,
+        "recency": 0.2051,
+        "relevance": 1.5
+      },
+      "sentiment": "negative",
+      "sentiment_score": -0.7071,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "feeds",
+      "id": "scribblebay-changelog-36ec0cd9ad",
+      "title": "Scribblebay: Why we are bringing back the lifetime plan",
+      "url": "https://scribblebay.example.com/blog/lifetime",
+      "created": "2026-12-03T09:00:00Z",
+      "kind": "release",
+      "text": "Our community asked, we listened.",
+      "author": "",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Scribblebay",
+      "channel": "Scribblebay changelog",
+      "targeted": true,
+      "score": 9.844,
+      "score_parts": {
+        "source_weight": 0.8,
+        "engagement": 1.0,
+        "recency": 0.8203,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "feeds",
+      "id": "notefold-changelog-21b8dd68fd",
+      "title": "Notefold 8.4: templates gallery and team permissions",
+      "url": "https://notefold.example.com/changelog/8-4",
+      "created": "2026-12-02T09:00:00Z",
+      "kind": "release",
+      "text": "Browse 200+ community templates. Granular team permissions for enterprise plans.",
+      "author": "",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Notefold",
+      "channel": "Notefold changelog",
+      "targeted": true,
+      "score": 8.916,
+      "score_parts": {
+        "source_weight": 0.8,
+        "engagement": 1.0,
+        "recency": 0.743,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "feeds",
+      "id": "scribblebay-changelog-fbd1bab4d3",
+      "title": "Introducing Scribblebay Spaces",
+      "url": "https://scribblebay.example.com/blog/spaces",
+      "created": "2026-11-29T09:00:00Z",
+      "kind": "release",
+      "text": "Shared spaces for teams with granular permissions.",
+      "author": "",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Scribblebay",
+      "channel": "Scribblebay changelog",
+      "targeted": true,
+      "score": 6.6245,
+      "score_parts": {
+        "source_weight": 0.8,
+        "engagement": 1.0,
+        "recency": 0.552,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "feeds",
+      "id": "notefold-changelog-e490f4b8a3",
+      "title": "Notefold 8.3.2: faster sync",
+      "url": "https://notefold.example.com/changelog/8-3-2",
+      "created": "2026-11-24T09:00:00Z",
+      "kind": "release",
+      "text": "Sync is now 3x faster on large workspaces.",
+      "author": "",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Notefold",
+      "channel": "Notefold changelog",
+      "targeted": true,
+      "score": 4.0377,
+      "score_parts": {
+        "source_weight": 0.8,
+        "engagement": 1.0,
+        "recency": 0.3365,
+        "relevance": 1.5
+      },
+      "sentiment": "positive",
+      "sentiment_score": 1.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "feeds",
+      "id": "notefold-changelog-d24c64ba02",
+      "title": "Price change for Notefold Teams",
+      "url": "https://notefold.example.com/changelog/pricing-2027",
+      "created": "2026-11-17T09:00:00Z",
+      "kind": "release",
+      "text": "Team plans drop to $6/user starting January.",
+      "author": "",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Notefold",
+      "channel": "Notefold changelog",
+      "targeted": true,
+      "score": 2.0189,
+      "score_parts": {
+        "source_weight": 0.8,
+        "engagement": 1.0,
+        "recency": 0.1682,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    },
+    {
+      "source": "feeds",
+      "id": "notefold-changelog-2edd0dae13",
+      "title": "Notefold 8.3: calendar integration",
+      "url": "https://notefold.example.com/changelog/8-3",
+      "created": "2026-11-08T09:00:00Z",
+      "kind": "release",
+      "text": "Two-way Google and Outlook calendar sync.",
+      "author": "",
+      "link": "",
+      "points": 0,
+      "comments": 0,
+      "rating": null,
+      "competitor": "Notefold",
+      "channel": "Notefold changelog",
+      "targeted": true,
+      "score": 0.8281,
+      "score_parts": {
+        "source_weight": 0.8,
+        "engagement": 1.0,
+        "recency": 0.069,
+        "relevance": 1.5
+      },
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "themes": [],
+      "also_seen": []
+    }
+  ],
+  "badge_url": "https://img.shields.io/badge/pulse%20%2830d%29-80%20mentions%20%C2%B7%2048%25%20positive-yellow",
+  "warnings": []
+}

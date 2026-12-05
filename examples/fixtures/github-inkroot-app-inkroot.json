@@ -1,0 +1,82 @@
+[
+ {
+  "id": 3471078,
+  "tag_name": "v5.2.0",
+  "name": "v5.2.0",
+  "body": "## Highlights\n- Real-time collaboration for shared notebooks\n- 2x faster full-text search",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-12-01T09:00:00Z",
+  "html_url": "https://github.com/inkroot-app/inkroot/releases/tag/v5.2.0",
+  "author": {
+   "login": "release-bot"
+  },
+  "reactions": {
+   "total_count": 128
+  }
+ },
+ {
+  "id": 46864319,
+  "tag_name": "v5.1.1",
+  "name": "v5.1.1",
+  "body": "### Fixes\n- Fix crash when importing large PDFs",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-11-22T09:00:00Z",
+  "html_url": "https://github.com/inkroot-app/inkroot/releases/tag/v5.1.1",
+  "author": {
+   "login": "release-bot"
+  },
+  "reactions": {
+   "total_count": 21
+  }
+ },
+ {
+  "id": 96383085,
+  "tag_name": "v5.3.0-beta.1",
+  "name": "v5.3.0 beta 1",
+  "body": "- New AI writing assistant (beta)",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-04T09:00:00Z",
+  "html_url": "https://github.com/inkroot-app/inkroot/releases/tag/v5.3.0-beta.1",
+  "author": {
+   "login": "release-bot"
+  },
+  "reactions": {
+   "total_count": 47
+  }
+ },
+ {
+  "id": 71555049,
+  "tag_name": "v5.4.0",
+  "name": "v5.4.0 draft",
+  "body": "unreleased",
+  "draft": true,
+  "prerelease": false,
+  "published_at": "2026-12-05T09:00:00Z",
+  "html_url": "https://github.com/inkroot-app/inkroot/releases/tag/v5.4.0",
+  "author": {
+   "login": "release-bot"
+  },
+  "reactions": {
+   "total_count": 0
+  }
+ },
+ {
+  "id": 80847600,
+  "tag_name": "v5.0.0",
+  "name": "v5.0.0",
+  "body": "Major release",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-10-14T09:00:00Z",
+  "html_url": "https://github.com/inkroot-app/inkroot/releases/tag/v5.0.0",
+  "author": {
+   "login": "release-bot"
+  },
+  "reactions": {
+   "total_count": 300
+  }
+ }
+]

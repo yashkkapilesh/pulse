@@ -1,0 +1,72 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "product-pulse"
+version = "0.1.0"
+description = "What the internet said about your product in the last 30 days: HN, Reddit, App Store reviews and competitor releases, ranked into a weekly digest."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "yashkkapilesh" }]
+keywords = ["product-management", "voice-of-customer", "competitive-intelligence", "hacker-news", "reddit", "app-store-reviews", "digest", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+  "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+pulse = "productpulse.cli:main"
+product-pulse = "productpulse.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yashkkapilesh/pulse"
+Issues = "https://github.com/yashkkapilesh/pulse/issues"
+Changelog = "https://github.com/yashkkapilesh/pulse/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/productpulse"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/productpulse", "tests", "examples", "README.md", "LICENSE", "CHANGELOG.md", "action.yml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "C4", "SIM", "RUF"]
+ignore = [
+  "RUF001", "RUF002", "RUF003",  # intentional typographic characters (·, –, ★) in output
+  "S101",                         # asserts are fine in tests
+  "SIM108",
+  "SIM905",                       # word lists as split strings are easier to edit
+  "S310",                         # every URL is checked by require_https() / scheme checks before opening
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B", "E501"]
+"src/productpulse/render/*" = ["E501"]  # HTML/SVG templates

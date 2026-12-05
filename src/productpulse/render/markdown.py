@@ -1,0 +1,161 @@
+"""Markdown digest -- designed to paste straight into Slack/Notion/a GitHub repo."""
+
+from __future__ import annotations
+
+import re
+
+from productpulse import __version__
+from productpulse.models import Digest, Item
+from productpulse.render import (
+    STAR,
+    badge_markdown,
+    engagement_label,
+    first_line,
+    headline,
+    notable_reviews,
+    period,
+    safe_url,
+    source_name,
+)
+from productpulse.text import truncate
+
+_MD_SPECIAL = re.compile(r"([\\`*_\[\]<>|#])")
+
+
+def esc(s: str) -> str:
+    """Escape user-derived text for inline Markdown (also neutralises raw HTML)."""
+    s = (s or "").replace("\r", " ").replace("\n", " ")
+    return _MD_SPECIAL.sub(r"\\\1", s)
+
+
+def link(text: str, url: str) -> str:
+    u = safe_url(url)
+    if not u:
+        return esc(text)
+    u = u.replace(" ", "%20").replace("(", "%28").replace(")", "%29")
+    return f"[{esc(text)}]({u})"
+
+
+def bar(pct: int, width: int = 20) -> str:
+    filled = round(pct / 100 * width)
+    return "█" * filled + "░" * (width - filled)
+
+
+def _date(it: Item) -> str:
+    return f"{it.created:%b} {it.created.day}"
+
+
+def render(d: Digest) -> str:
+    s = d.stats
+    out: list[str] = []
+    w = out.append
+    w(f"# {esc(d.product)} pulse: what the internet said ({period(d)})")
+    w("")
+    w(f"**{headline(d)}**")
+    w("")
+    w("> " + esc(d.summary))
+    if d.summary_source != "template":
+        w(">")
+        w(f"> _Summary written by {esc(d.summary_source)}; every number above and below is computed by pulse._")
+    w("")
+
+    if d.warnings:
+        w("<details><summary>Collection warnings</summary>")
+        w("")
+        for msg in d.warnings:
+            w(f"- {esc(msg)}")
+        w("")
+        w("</details>")
+        w("")
+
+    w(f"## Top {min(len(d.mentions), _top_n(d))} mentions")
+    w("")
+    if d.mentions:
+        w("| # | Score | Where | Mention | Engagement | Mood |")
+        w("|---|------:|-------|---------|------------|------|")
+        for n, it in enumerate(d.mentions[: _top_n(d)], 1):
+            where = f"{source_name(it.source)}" + (f" · {esc(it.channel)}" if it.channel else "")
+            w(
+                f"| {n} | {it.score:.1f} | {where} | {link(truncate(it.title, 90), it.url)} ({_date(it)}) "
+                f"| {esc(engagement_label(it))} | {it.sentiment} |"
+            )
+    else:
+        w("_No mentions found in this window._")
+    w("")
+
+    w("## Sentiment split")
+    w("")
+    w("```")
+    for lab in ("positive", "neutral", "negative"):
+        w(f"{lab:<9} {bar(s[lab + '_pct'])} {s[lab]:>4}  ({s[lab + '_pct']}%)")
+    w("```")
+    if s["reviews"]:
+        hist = "  ".join(f"{k}{STAR} {v}" for k, v in s["rating_histogram"].items())
+        w("")
+        w(f"App Store: **{s['avg_rating']:.1f}{STAR}** average over {s['reviews']} reviews ({hist})")
+    w("")
+
+    w("## Themes this period")
+    w("")
+    if d.themes:
+        w("| Theme | Mentions | Positive | Negative | Top example |")
+        w("|-------|---------:|---------:|---------:|-------------|")
+        for t in d.themes[:8]:
+            ex = d.item_by_uid(t.examples[0]) if t.examples else None
+            exs = link(truncate(ex.title, 70), ex.url) if ex else ""
+            w(f"| {esc(t.name)} | {t.count} | {t.positive} | {t.negative} | {exs} |")
+    else:
+        w("_Not enough data for themes._")
+    w("")
+
+    loved, hurting = notable_reviews(d)
+    if loved or hurting:
+        w("## Notable reviews")
+        w("")
+        for title, group in (("What people love", loved), ("What hurts", hurting)):
+            if not group:
+                continue
+            w(f"### {title}")
+            w("")
+            for it in group:
+                w(f"> **{esc(it.title)}** {STAR * (it.rating or 0)}")
+                w(f"> {esc(truncate(it.text, 280))}")
+                w(f"> — {esc(it.author or 'anonymous')}, {_date(it)} · {link(source_name(it.source), it.url)}")
+                w("")
+
+    w("## Competitor moves")
+    w("")
+    if d.competitor_moves:
+        for it in d.competitor_moves[:10]:
+            summary = first_line(it.text)
+            eng = f" · {it.points} reactions" if it.points else ""
+            line = f"- **{esc(it.competitor or '')}**: {link(it.title, it.url)} ({_date(it)}{eng})"
+            if summary:
+                line += f" — {esc(summary)}"
+            w(line)
+    else:
+        w("_No competitor releases or changelog entries in this window._")
+    w("")
+
+    w("## Where the conversation happened")
+    w("")
+    for src, cnt in s["by_source"].items():
+        w(f"- {source_name(src)}: {cnt}")
+    dropped = ", ".join(f"{k.replace('_', ' ')}: {v}" for k, v in s["dropped"].items())
+    if dropped:
+        w(f"- Filtered out: {dropped}")
+    w("")
+    w(
+        "<sub>Ranking: score = 10 × source weight × (1 + ln(1 + points + 2·comments + rating extremity)) "
+        "× 0.5^(age / half-life) × keyword relevance. Sentiment: transparent word lexicon; star ratings "
+        f"dominate for reviews. Generated by [pulse](https://github.com/yashkkapilesh/pulse) v{__version__} on "
+        f"{d.generated_at:%Y-%m-%d}.</sub>"
+    )
+    w("")
+    w(badge_markdown(d))
+    w("")
+    return "\n".join(out)
+
+
+def _top_n(d: Digest) -> int:
+    return int(d.stats.get("top_n", 10))

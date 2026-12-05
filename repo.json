@@ -1,0 +1,6 @@
+{
+  "name": "pulse",
+  "description": "What the internet said about your product in the last 30 days. Pulls Hacker News, Reddit, App Store reviews and competitor releases/changelogs, ranks them with a transparent formula and writes a weekly digest + share card. Keyless, local-first, stdlib-only CLI, Agent Skill and GitHub Action.",
+  "topics": ["product-management", "voice-of-customer", "competitive-intelligence", "social-listening", "hacker-news", "reddit", "app-store-reviews", "github-action", "agent-skills", "cli", "python", "digest"],
+  "homepage": ""
+}

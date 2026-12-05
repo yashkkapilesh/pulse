@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement to pulse
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Who is it for (PM, PMM, founder...) and what do they do today instead?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Fit with pulse principles
+      options:
+        - label: Works without an API key (deterministic core); any LLM use is optional
+        - label: Stays standard-library only at runtime

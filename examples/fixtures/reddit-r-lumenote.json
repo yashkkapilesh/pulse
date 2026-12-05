@@ -1,0 +1,200 @@
+{
+ "kind": "Listing",
+ "data": {
+  "after": null,
+  "children": [
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b01",
+     "subreddit": "lumenote",
+     "title": "3.0 megathread: share your feedback",
+     "selftext": "Post bugs and praise here. The team is reading.",
+     "score": 156,
+     "num_comments": 289,
+     "created_utc": 1796256000.0,
+     "author": "redditor_1h3b01",
+     "permalink": "/r/lumenote/comments/1h3b01/3_0_megathread_share_your_feedback/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b01/3_0_megathread_share_your_feedback/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b02",
+     "subreddit": "lumenote",
+     "title": "Sync conflict lost my edits",
+     "selftext": "Edited the same note on two devices and one version vanished. Is there a history view?",
+     "score": 74,
+     "num_comments": 31,
+     "created_utc": 1796101200.0,
+     "author": "redditor_1h3b02",
+     "permalink": "/r/lumenote/comments/1h3b02/sync_conflict_lost_my_edits/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b02/sync_conflict_lost_my_edits/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b03",
+     "subreddit": "lumenote",
+     "title": "My minimalist dark theme setup",
+     "selftext": "Sharing my clean setup with the new theme engine. Love how it looks.",
+     "score": 98,
+     "num_comments": 17,
+     "created_utc": 1795748400.0,
+     "author": "redditor_1h3b03",
+     "permalink": "/r/lumenote/comments/1h3b03/my_minimalist_dark_theme_setup/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b03/my_minimalist_dark_theme_setup/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b04",
+     "subreddit": "lumenote",
+     "title": "Please add a lifetime plan",
+     "selftext": "Subscriptions everywhere. Would pay for a lifetime license.",
+     "score": 133,
+     "num_comments": 64,
+     "created_utc": 1795420800.0,
+     "author": "redditor_1h3b04",
+     "permalink": "/r/lumenote/comments/1h3b04/please_add_a_lifetime_plan/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b04/please_add_a_lifetime_plan/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b05",
+     "subreddit": "lumenote",
+     "title": "Calendar integration is finally here?",
+     "selftext": "Saw it in the beta. Huge if true.",
+     "score": 61,
+     "num_comments": 22,
+     "created_utc": 1795338000.0,
+     "author": "redditor_1h3b05",
+     "permalink": "/r/lumenote/comments/1h3b05/calendar_integration_is_finally_here/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b05/calendar_integration_is_finally_here/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b06",
+     "subreddit": "lumenote",
+     "title": "Battery drain on Android since 3.0",
+     "selftext": "Phone drains 20% overnight with the app in background.",
+     "score": 52,
+     "num_comments": 28,
+     "created_utc": 1796180400.0,
+     "author": "redditor_1h3b06",
+     "permalink": "/r/lumenote/comments/1h3b06/battery_drain_on_android_since_3_0/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b06/battery_drain_on_android_since_3_0/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b07",
+     "subreddit": "lumenote",
+     "title": "Tables plugin is amazing",
+     "selftext": "Whoever built the tables plugin: thank you.",
+     "score": 87,
+     "num_comments": 11,
+     "created_utc": 1795071600.0,
+     "author": "redditor_1h3b07",
+     "permalink": "/r/lumenote/comments/1h3b07/tables_plugin_is_amazing/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b07/tables_plugin_is_amazing/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b08",
+     "subreddit": "lumenote",
+     "title": "How do you organize research notes?",
+     "selftext": "Looking for folder vs tag strategies.",
+     "score": 34,
+     "num_comments": 41,
+     "created_utc": 1794790800.0,
+     "author": "redditor_1h3b08",
+     "permalink": "/r/lumenote/comments/1h3b08/how_do_you_organize_research_notes/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b08/how_do_you_organize_research_notes/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b09",
+     "subreddit": "lumenote",
+     "title": "Export to PDF broken for long notes",
+     "selftext": "Pages get cut off. Bug report filed.",
+     "score": 27,
+     "num_comments": 9,
+     "created_utc": 1795910400.0,
+     "author": "redditor_1h3b09",
+     "permalink": "/r/lumenote/comments/1h3b09/export_to_pdf_broken_for_long_notes/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b09/export_to_pdf_broken_for_long_notes/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b10",
+     "subreddit": "lumenote",
+     "title": "Weekly tips thread",
+     "selftext": "Share a tip!",
+     "score": 22,
+     "num_comments": 35,
+     "created_utc": 1794196800.0,
+     "author": "redditor_1h3b10",
+     "permalink": "/r/lumenote/comments/1h3b10/weekly_tips_thread/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b10/weekly_tips_thread/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b11",
+     "subreddit": "lumenote",
+     "title": "The new quick capture is so fast",
+     "selftext": "Opens instantly from the lock screen. Great work.",
+     "score": 66,
+     "num_comments": 8,
+     "created_utc": 1796367600.0,
+     "author": "redditor_1h3b11",
+     "permalink": "/r/lumenote/comments/1h3b11/the_new_quick_capture_is_so_fast/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b11/the_new_quick_capture_is_so_fast/",
+     "over_18": false
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "1h3b12",
+     "subreddit": "lumenote",
+     "title": "Sync stuck at 99%",
+     "selftext": "Restarting fixes it but it's annoying.",
+     "score": 19,
+     "num_comments": 12,
+     "created_utc": 1795647600.0,
+     "author": "redditor_1h3b12",
+     "permalink": "/r/lumenote/comments/1h3b12/sync_stuck_at_99/",
+     "url": "https://www.reddit.com/r/lumenote/comments/1h3b12/sync_stuck_at_99/",
+     "over_18": false
+    }
+   }
+  ]
+ }
+}

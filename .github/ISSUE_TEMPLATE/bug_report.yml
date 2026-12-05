@@ -1,0 +1,28 @@
+name: Bug report
+description: Something in pulse is broken or produces wrong numbers
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Ideally reproducible with `pulse demo` or `pulse run --offline <fixtures>`. Please remove any private data, tokens or webhook URLs.
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: pulse version (`pulse --version`) and Python version
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Which source is involved?
+      options: [hackernews, reddit, appstore, github_releases, feeds, renderer/output, delivery (Slack/email), GitHub Action, other]

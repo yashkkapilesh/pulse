@@ -1,0 +1,38 @@
+# Copy this file to .github/workflows/pulse-weekly.yml in YOUR product repo,
+# add a pulse.json at the repo root (run `pulse init`), and you will get a
+# Markdown digest committed to pulse/ every Monday morning.
+name: pulse weekly digest
+
+on:
+  schedule:
+    - cron: "17 7 * * 1" # Mondays 07:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write # needed to commit the digest
+
+concurrency:
+  group: pulse-weekly
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      # Pin to a release tag or, better, a full commit SHA of yashkkapilesh/pulse.
+      - uses: yashkkapilesh/pulse@v0.1.0
+        with:
+          config: pulse.json
+          output-dir: pulse
+          formats: md,svg,json
+          window-days: "30"
+          # extra-args: "--slack"   # also post to Slack (needs the secret below)
+        env:
+          # Raises the GitHub API rate limit for competitor releases. Read-only use.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional delivery / LLM settings (all opt-in):
+          # PULSE_SLACK_WEBHOOK: ${{ secrets.PULSE_SLACK_WEBHOOK }}
+          # ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # then add --llm to extra-args
