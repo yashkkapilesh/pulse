@@ -289,7 +289,7 @@ Small, local-first, open-source tools for product people:
 - [roadmap-timemachine](https://github.com/yashkkapilesh/roadmap-timemachine): churn analytics for roadmaps
 - [statusd](https://github.com/yashkkapilesh/statusd): cross-tool status diffs for PMs and TPMs
 - [trace-graph](https://github.com/yashkkapilesh/trace-graph): why does this feature exist?
-- [premortem](https://github.com/yashkkapilesh/premortem): A red-team panel for product bets
+- [premortem](https://github.com/yashkkapilesh/premortem): a red-team panel for product bets
 - [spec-drift](https://github.com/yashkkapilesh/spec-drift): did we build what we specified?
 - [decision-ledger](https://github.com/yashkkapilesh/decision-ledger): product decisions vanish into Slack
 - [meeting-receipt](https://github.com/yashkkapilesh/meeting-receipt): the cost and outcome of every meeting
@@ -306,7 +306,7 @@ Small, local-first, open-source tools for product people:
 - [change-impact](https://github.com/yashkkapilesh/change-impact): diff two versions of a BRD or PRD and see which Jira/Linear stories, tests and API endpoints the change reaches
 - [pm-wrapped](https://github.com/yashkkapilesh/pm-wrapped): your year in product as eight bold story cards
 - [pm-bench](https://github.com/yashkkapilesh/pm-bench): an open benchmark of LLMs on real PM work: 100 tasks across PRD critique, prioritisation, synthesis faithfulness, metric reasoning and requirement quality
-- [product-sense-daily](https://github.com/yashkkapilesh/product-sense-daily): A daily product-sense puzzle for PMs
+- [product-sense-daily](https://github.com/yashkkapilesh/product-sense-daily): a daily product-sense puzzle for PMs
 - [pm-interview-gym](https://github.com/yashkkapilesh/pm-interview-gym): mock PM interviews scored like a boxing judge
 - [product-md](https://github.com/yashkkapilesh/product-md): product.md: an open standard for a /product/ folder (product, personas, metrics, strategy, decisions) that every agent and PM tool can read
 
