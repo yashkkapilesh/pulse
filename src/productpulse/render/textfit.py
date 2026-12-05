@@ -31,7 +31,10 @@ def text_width(text: str, size: float, weight: int = 800) -> float:
 
 
 def ellipsize(text: str, max_width: float, size: float, weight: int = 800) -> str:
-    """Return ``text`` unchanged if it fits, else the longest prefix that fits plus an ellipsis."""
+    """Return ``text`` unchanged if it fits, else the longest whole-word prefix that fits plus an ellipsis.
+
+    A single word wider than the space is cut mid-word, since there is no boundary to use.
+    """
     text = " ".join((text or "").split())
     if text_width(text, size, weight) <= max_width:
         return text
@@ -42,7 +45,10 @@ def ellipsize(text: str, max_width: float, size: float, weight: int = 800) -> st
             lo = mid
         else:
             hi = mid - 1
-    return (text[:lo].rstrip(" ,;:–—-") + ELLIPSIS) if lo else ELLIPSIS
+    cut = text[:lo]
+    if lo < len(text) and text[lo] != " " and " " in cut:
+        cut = cut[: cut.rindex(" ")]  # never end mid-word when a word boundary is available
+    return (cut.rstrip(" ,;:–—-") + ELLIPSIS) if cut.strip() else ELLIPSIS
 
 
 def wrap(text: str, max_width: float, size: float, weight: int = 800) -> list[str]:

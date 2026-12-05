@@ -188,12 +188,13 @@ def _chart(d: Digest, *, x0: float, x1: float, top: float, base: float, order: l
             out.append(_text(x1, base + 24, lab, 17, 400, INK2, "end"))
         else:
             out.append(_text(lx, base + 24, lab, 17, 400, INK2))
-    idx, lead = peak(d, days)
-    if idx >= 0 and lead is not None:
+    idx, _lead = peak(d, days)
+    if idx >= 0:
         day = days[idx]
         cx = x0 + idx * slot + slot / 2
         bar_top = base - day.total / mx * plot_h - 2 * r - 8
-        note = f"{peak_head(d, day)}. Top story: “{lead.title}”"
+        head = peak_head(d, day)
+        note = f"Busiest day: {head}" if step == 1 else f"Busiest week: {head[0].lower()}{head[1:]}"
         ty = top + 16
         right_room, left_room = x1 - cx + 4, cx - x0 + 4
         if right_room >= left_room:

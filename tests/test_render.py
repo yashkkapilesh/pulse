@@ -45,6 +45,9 @@ class TestPeakNote(unittest.TestCase):
         self.assertEqual(days[idx].mood, "negative")
         for out in (html_r.render(d), svg.render(d), md.render(d)):
             self.assertIn(head, out)
+        card = svg.render(d)
+        self.assertIn("Busiest day: Dec 2, 6 mentions, mostly negative", card)
+        self.assertNotIn("Top story", card)
 
 
 class TestDaily(unittest.TestCase):
@@ -86,6 +89,17 @@ class TestTextFit(unittest.TestCase):
         self.assertTrue(lines[-1].endswith("…"))
         for line in lines:
             self.assertLessEqual(textfit.text_width(line, size), 1072)
+
+    def test_ellipsize_cuts_at_word_boundary(self):
+        text = "Lumenote 3.0 is out and the encrypted sync is fantastic"
+        for width in range(120, 520, 7):
+            out = textfit.ellipsize(text, width, 17, 600)
+            if out == text:
+                continue
+            self.assertTrue(out.endswith("…"))
+            self.assertIn(out[:-1], text)
+            words = out[:-1].split(" ")
+            self.assertTrue(all(w in text.split(" ") for w in words), out)
 
     def test_long_single_word_is_cut(self):
         lines = textfit.wrap("W" * 200, 400, 40)
