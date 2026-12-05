@@ -37,6 +37,8 @@ from productpulse.render import svg as svg_render
 from productpulse.render.fonts import MONO, SANS, font_face_css
 from productpulse.text import truncate
 
+from .presentation import enhance_report
+
 CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:"
 
 #: Stacking shades for sources, biggest source first (darkest, at the bottom of each bar).
@@ -505,6 +507,7 @@ def sources(d: Digest) -> str:
     return "".join(out)
 
 
+@enhance_report
 def render(d: Digest) -> str:
     title = finding(d)
     parts: list[str] = []
