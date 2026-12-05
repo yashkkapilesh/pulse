@@ -13,7 +13,7 @@ from pathlib import Path
 from productpulse import __version__, config, engine, llm
 from productpulse.deliver import DeliveryError, send_email, send_slack, write_files
 from productpulse.net import FixtureTransport, LiveTransport, Transport
-from productpulse.render import badge_markdown, headline, jsonout, markdown, svg
+from productpulse.render import badge_markdown, jsonout, markdown, svg, terminal
 from productpulse.render import html as html_r
 from productpulse.sources import get_sources
 
@@ -104,6 +104,10 @@ def _log(args: argparse.Namespace, msg: str) -> None:
         print(msg, file=sys.stderr)
 
 
+def _color() -> bool:
+    return terminal.use_color(sys.stderr)
+
+
 def cmd_run(args: argparse.Namespace, demo: bool = False) -> int:
     env = dict(os.environ)
     offline_dir: Path | None
@@ -126,7 +130,7 @@ def cmd_run(args: argparse.Namespace, demo: bool = False) -> int:
             cfg.window_days = int(config._num(args.window_days, "--window-days", 1, 365))
         now = _parse_now(args.now)
     except (config.ConfigError, argparse.ArgumentTypeError) as e:
-        print(f"pulse: error: {e}", file=sys.stderr)
+        print(terminal.error(str(e), _color()), file=sys.stderr)
         return EXIT_USAGE
 
     transport: Transport
@@ -134,7 +138,7 @@ def cmd_run(args: argparse.Namespace, demo: bool = False) -> int:
         try:
             transport = FixtureTransport(offline_dir)
         except FileNotFoundError as e:
-            print(f"pulse: error: {e}", file=sys.stderr)
+            print(terminal.error(str(e), _color()), file=sys.stderr)
             return EXIT_USAGE
         now = now or _manifest_now(offline_dir) or engine.utcnow()
         _log(args, f"pulse: offline mode, reading fixtures from {offline_dir}")
@@ -156,14 +160,14 @@ def cmd_run(args: argparse.Namespace, demo: bool = False) -> int:
             digest.summary_source = f"LLM ({label})"
         except llm.LLMError as e:
             digest.warnings.append(f"LLM summary skipped: {e}")
-            _log(args, f"pulse: warning: {e}; using the template summary")
+            _log(args, terminal.warning(f"{e}; using the template summary", _color()))
 
     for w in digest.warnings:
-        _log(args, f"pulse: warning: {w}")
+        _log(args, terminal.warning(w, _color()))
 
     stem = args.stem.replace("{date}", f"{now:%Y-%m-%d}")
     if "/" in stem or "\\" in stem or stem.startswith("."):
-        print("pulse: error: --stem must be a plain file name", file=sys.stderr)
+        print(terminal.error("--stem must be a plain file name", _color()), file=sys.stderr)
         return EXIT_USAGE
     outputs = {fmt: RENDERERS[fmt](digest) for fmt in args.format}
     written = write_files(outputs, Path(args.out), stem)
@@ -173,10 +177,13 @@ def cmd_run(args: argparse.Namespace, demo: bool = False) -> int:
     elif args.stdout == "json":
         print(outputs.get("json") or jsonout.render(digest))
 
-    _log(args, f"pulse: {digest.product}: {headline(digest)}")
-    for path in written:
-        _log(args, f"  wrote {path}")
-    _log(args, f"  badge: {badge_markdown(digest)}")
+    if "md" in outputs:
+        md_path = next(p for p in written if p.suffix == ".md")
+        hint = f"README badge: copy the last line of {md_path}"
+    else:
+        hint = f"README badge: {badge_markdown(digest)}"
+    _log(args, "")
+    _log(args, terminal.summary(digest, written, _color(), hint))
 
     rc = EXIT_OK
     if args.slack:
@@ -184,14 +191,14 @@ def cmd_run(args: argparse.Namespace, demo: bool = False) -> int:
             send_slack(digest, env)
             _log(args, "  posted to Slack")
         except DeliveryError as e:
-            print(f"pulse: error: {e}", file=sys.stderr)
+            print(terminal.error(str(e), _color()), file=sys.stderr)
             rc = EXIT_DELIVERY
     if args.email:
         try:
             send_email(digest, outputs.get("md") or markdown.render(digest), outputs.get("html") or html_r.render(digest), env)
             _log(args, "  sent email")
         except DeliveryError as e:
-            print(f"pulse: error: {e}", file=sys.stderr)
+            print(terminal.error(str(e), _color()), file=sys.stderr)
             rc = EXIT_DELIVERY
 
     s = digest.stats

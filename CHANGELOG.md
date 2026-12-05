@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Redesigned every output as a weekly newspaper: emerald masthead, the finding as the headline, a mentions-per-day
+  chart stacked by source with each day's mood marked, top stories in columns, real tables.
+- Markdown digest now reads like a newsletter (headline, numbers, top stories, reviews, themes, competitor moves).
+- New 1200×630 share card with measured, ellipsized text; terminal summary fits 80 columns and respects `NO_COLOR`.
+- Reports embed Schibsted Grotesk and JetBrains Mono (SIL OFL 1.1) as data URIs; no external requests.
+
 ## [0.1.0] - 2026-12-05
 
 ### Added

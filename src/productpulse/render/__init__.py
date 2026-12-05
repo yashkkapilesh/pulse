@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import re
 import urllib.parse
+from dataclasses import dataclass, field
+from datetime import date, timedelta
 
-from productpulse.models import Digest, Item
+from productpulse.models import Digest, Item, Theme
 from productpulse.text import strip_html, truncate
 
 SOURCE_NAMES = {
@@ -101,3 +103,171 @@ def badge_url(d: Digest) -> str:
 
 def badge_markdown(d: Digest) -> str:
     return f"[![pulse]({badge_url(d)})](https://github.com/yashkkapilesh/pulse)"
+
+
+# --- editorial helpers shared by every surface ------------------------------------
+
+FAMILY_LINE = "Part of the PM tools family"
+REPO_URL = "github.com/yashkkapilesh/pulse"
+
+
+def short_date(d: date) -> str:
+    return f"{d:%b} {d.day}"
+
+
+def theme_label(t: Theme, *, lower: bool = False) -> str:
+    """Theme name for prose. ``lower`` lowercases a leading capital unless it starts an acronym."""
+    name = t.name
+    if lower and len(name) > 1 and name[0].isupper() and not name[1].isupper():
+        name = name[0].lower() + name[1:]
+    return name
+
+
+def praised_theme(d: Digest) -> Theme | None:
+    cands = [t for t in d.themes if t.positive > t.negative and t.positive >= 2]
+    return max(cands, key=lambda t: (t.positive, t.count, t.name), default=None)
+
+
+def complained_theme(d: Digest) -> Theme | None:
+    cands = [t for t in d.themes if t.negative > t.positive and t.negative >= 2]
+    return max(cands, key=lambda t: (t.negative, t.count, t.name), default=None)
+
+
+def finding(d: Digest) -> str:
+    """The digest's headline, written like a newspaper headline. Deterministic."""
+    s = d.stats
+    n, moves = s["mentions"], s["competitor_moves"]
+    if not n:
+        if moves:
+            return f"No one mentioned {d.product}; competitors shipped {moves} update{'s' if moves != 1 else ''}"
+        return f"A quiet month: no one mentioned {d.product}"
+    good, bad = praised_theme(d), complained_theme(d)
+    if good and bad and good.name != bad.name:
+        return f"{theme_label(good)} won praise; {theme_label(bad, lower=True)} drew the complaints"
+    if good:
+        return f"{s['positive_pct']}% positive, led by praise for {theme_label(good, lower=True)}"
+    if bad:
+        return f"{theme_label(bad)} drove the complaints, {s['negative_pct']}% negative overall"
+    return f"{d.product} came up {n} time{'s' if n != 1 else ''} in {d.window_days} days"
+
+
+@dataclass
+class Day:
+    """One bucket of the mentions-per-day chart."""
+
+    start: date
+    by_source: dict[str, int] = field(default_factory=dict)
+    positive: int = 0
+    negative: int = 0
+    neutral: int = 0
+
+    @property
+    def total(self) -> int:
+        return self.positive + self.negative + self.neutral
+
+    @property
+    def mood(self) -> str:
+        """``positive`` / ``negative`` if one side outnumbers the other, else ``even``."""
+        if self.positive > self.negative:
+            return "positive"
+        if self.negative > self.positive:
+            return "negative"
+        return "even"
+
+
+def bucket_days(d: Digest) -> int:
+    """Days per bar: daily up to ~two months, weekly beyond that."""
+    span = (d.window_end.date() - d.window_start.date()).days + 1
+    return 1 if span <= 62 else 7
+
+
+def daily(d: Digest) -> list[Day]:
+    """Own-product mentions per day (or week), stacked by source, with the sentiment split."""
+    first, last = d.window_start.date(), d.window_end.date()
+    step = bucket_days(d)
+    days: list[Day] = []
+    cur = first
+    while cur <= last:
+        days.append(Day(cur))
+        cur += timedelta(days=step)
+    for it in d.mentions:
+        idx = (it.created.date() - first).days // step
+        if not 0 <= idx < len(days):
+            continue
+        day = days[idx]
+        day.by_source[it.source] = day.by_source.get(it.source, 0) + 1
+        if it.sentiment == "positive":
+            day.positive += 1
+        elif it.sentiment == "negative":
+            day.negative += 1
+        else:
+            day.neutral += 1
+    return days
+
+
+def peak(d: Digest, days: list[Day]) -> tuple[int, Item | None]:
+    """Index of the busiest bucket (latest wins ties) and its highest-ranked mention."""
+    if not days or not any(x.total for x in days):
+        return -1, None
+    idx = max(range(len(days)), key=lambda i: (days[i].total, i))
+    step = bucket_days(d)
+    lo, hi = days[idx].start, days[idx].start + timedelta(days=step)
+    lead = next((it for it in d.mentions if lo <= it.created.date() < hi), None)
+    return idx, lead
+
+
+def source_order(d: Digest) -> list[str]:
+    """Sources by mention count (biggest first); this is also the stacking order, bottom up."""
+    return list(d.stats["by_source"])
+
+
+def lede(d: Digest) -> str:
+    """One sentence of context under the headline."""
+    s = d.stats
+    n = s["mentions"]
+    if not n:
+        return f"Nothing about {d.product} turned up on the sources pulse watched between {period(d)}."
+    order = source_order(d)
+    where = f", most often on {source_name(order[0])}" if order else ""
+    days = daily(d)
+    idx, lead = peak(d, days)
+    text = f"{d.product} came up {n} time{'s' if n != 1 else ''} in {d.window_days} days{where}"
+    if idx >= 0 and lead is not None:
+        when = short_date(days[idx].start)
+        if bucket_days(d) > 1:
+            when = f"the week of {when}"
+        text += f"; the conversation peaked on {when} with \u201c{truncate(lead.title, 80)}\u201d"
+    return text + "."
+
+
+def rating_text(d: Digest) -> str:
+    s = d.stats
+    if s["avg_rating"] is None:
+        return ""
+    return f"{s['avg_rating']:.1f}"
+
+
+def engagement_parts(it: Item) -> list[tuple[str, str]]:
+    """(number, unit) pairs for an item's engagement, e.g. [("412", "points"), ("187", "comments")]."""
+    out: list[tuple[str, str]] = []
+    if it.kind == "review":
+        if it.points:
+            out.append((f"{it.points}", "found helpful"))
+        return out
+    if it.points:
+        unit = "reactions" if it.kind == "release" else ("point" if it.points == 1 else "points")
+        out.append((f"{it.points:,}", unit))
+    if it.comments:
+        out.append((f"{it.comments:,}", "comment" if it.comments == 1 else "comments"))
+    return out
+
+
+def where(it: Item) -> str:
+    """Source plus channel, written as a byline: "Reddit, r/productivity"."""
+    src = source_name(it.source)
+    ch = (it.channel or "").strip()
+    if it.source == "hackernews":
+        return f"{src} comment" if ch.startswith("comment") else src
+    if it.source == "appstore" and ch:
+        return ch.replace(" · ", ", ")
+    return f"{src}, {ch}" if ch else src

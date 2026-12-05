@@ -162,7 +162,8 @@ class TestCLI(unittest.TestCase):
             rc, _, err = self.run_cli("demo", "-o", tmp)
             self.assertEqual(rc, 0, err)
             self.assertEqual(sorted(p.suffix for p in Path(tmp).iterdir()), [".html", ".json", ".md", ".svg"])
-            self.assertIn("80 mentions", err)
+            self.assertIn("80  mentions", err)
+            self.assertIn("Design & UX won praise", err)
 
     def test_offline_run_and_gates(self):
         with tempfile.TemporaryDirectory() as tmp:

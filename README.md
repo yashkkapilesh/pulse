@@ -1,8 +1,10 @@
 # pulse
 
-**What the internet said about your product in the last 30 days.** A weekly digest of your Hacker News and Reddit
-mentions, App Store reviews and competitor releases, ranked by engagement. Built for PMs, PMMs and founders who
-want voice-of-customer and competitor monitoring without paying for a tool or checking five tabs by hand.
+**What the internet said about your product in the last 30 days**, as a weekly digest: Hacker News and Reddit
+mentions, App Store reviews and competitor releases, ranked by engagement. For PMs, PMMs and founders who want
+voice-of-customer and competitor monitoring without paying for a tool or checking five tabs by hand.
+
+![Share card generated from the bundled example](examples/output/pulse-2026-12-05.svg)
 
 [![CI](https://github.com/yashkkapilesh/pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/yashkkapilesh/pulse/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -10,10 +12,10 @@ want voice-of-customer and competitor monitoring without paying for a tool or ch
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies: 0](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 
-<!-- Demo GIF: record with `vhs docs/demo.tape` (see docs/README.md) -->
-![pulse demo](docs/demo.gif)
+Each run writes a Markdown newsletter, a self-contained HTML report laid out like a newspaper, JSON and the share
+card above. The HTML report for the bundled example:
 
-![Share card generated from the bundled example](examples/output/pulse-2026-12-05.svg)
+[![HTML report: masthead, headline, mentions per day](docs/report.png)](examples/output/pulse-2026-12-05.html)
 
 ## What's New
 
@@ -44,48 +46,61 @@ No API key, no account, no telemetry. Standard library only.
 
 ## Sample output
 
-Real output of `pulse demo` (fictional product "Lumenote", recorded fixtures, so it is reproducible):
+Real output of `pulse demo` (fictional product "Lumenote", recorded fixtures, so it is reproducible). The terminal:
 
-````text
-$ pulse demo --stdout md
-# Lumenote pulse: what the internet said (Nov 5 – Dec 5, 2026)
+```text
+$ pulse demo
+Lumenote Pulse  Nov 5 – Dec 5, 2026
 
-**80 mentions · 48% positive · 3.7★ avg · 11 competitor moves**
+Design & UX won praise; bugs & reliability drew the complaints
 
-> Lumenote was mentioned 80 times in the last 30 days (48% positive, 25% negative). Most of the conversation happened on Reddit (32). The biggest theme was Design & UX (17 mentions, mostly positive). App Store reviews averaged 3.7★ across 26 reviews. Competitors shipped 11 updates (Notefold, Scribblebay, Inkroot). Top mention: “Show HN: Lumenote 3.0 – local-first notes with end-to-end encrypted sync”.
+     80  mentions
+    48%  positive
+    25%  negative
+    3.7  average App Store rating (26 reviews)
+     11  competitor moves
 
-## Top 10 mentions
+Top stories
+  113.2  Show HN: Lumenote 3.0 – local-first notes with end-to-…  Hacker News
+   96.4  Lumenote 3.0 is out and the encrypted sync is fantastic  Reddit
+   74.4  Lumenote's sync engine: how we built conflict-free off…  Hacker News
 
-| # | Score | Where | Mention | Engagement | Mood |
-|---|------:|-------|---------|------------|------|
-| 1 | 113.2 | Hacker News · story | [Show HN: Lumenote 3.0 – local-first notes with end-to-end encrypted sync](https://news.ycombinator.com/item?id=46100000) (Dec 3) | 412 pts · 187 comments | neutral |
-| 2 | 96.4 | Reddit · r/productivity | [Lumenote 3.0 is out and the encrypted sync is fantastic](https://www.reddit.com/r/productivity/comments/1h2a01/lumenote_3_0_is_out_and_the_encrypted_sy/) (Dec 2) | 854 pts · 216 comments | positive |
-| 3 | 74.4 | Hacker News · story | [Lumenote's sync engine: how we built conflict-free offline editing](https://news.ycombinator.com/item?id=46099452) (Nov 30) | 233 pts · 64 comments | neutral |
-…
-
-## Sentiment split
-
+Wrote
+  pulse-demo/pulse-2026-12-05.md
+  pulse-demo/pulse-2026-12-05.html
+  pulse-demo/pulse-2026-12-05.json
+  pulse-demo/pulse-2026-12-05.svg
 ```
-positive  ██████████░░░░░░░░░░   38  (48%)
-neutral   ██████░░░░░░░░░░░░░░   22  (28%)
-negative  █████░░░░░░░░░░░░░░░   20  (25%)
-```
 
-## Competitor moves
+The top of the Markdown digest (`pulse demo --stdout md`), the file you commit or paste into Slack:
 
-- **Inkroot**: [Inkroot v5.3.0 beta 1 (v5.3.0-beta.1)](https://github.com/inkroot-app/inkroot/releases/tag/v5.3.0-beta.1) (Dec 4 · 47 reactions) — New AI writing assistant (beta)
-- **Scribblebay**: [Scribblebay 2026.12.1](https://github.com/scribblebay/scribblebay/releases/tag/2026.12.1) (Dec 3 · 64 reactions) — Lifetime plan is back for a limited time; plus offline mode for Android.
+````markdown
+# Design & UX won praise; bugs & reliability drew the complaints
+
+**Lumenote Pulse**, 30-day edition, Nov 5 – Dec 5, 2026
+
+Lumenote came up 80 times in 30 days, most often on Reddit; the conversation peaked on Dec 2 with
+“Lumenote 3.0 is out and the encrypted sync is fantastic”.
+
+| Mentions | Positive | Negative | App Store | Competitor moves |
+|---:|---:|---:|---:|---:|
+| **80** | **48%** | **25%** | **3.7** of 5 (26 reviews) | **11** |
+
+## Top stories
+
+### [Show HN: Lumenote 3.0 – local-first notes with end-to-end encrypted sync](https://news.ycombinator.com/item?id=46100000)
+
+Hacker News, Dec 3. 412 points and 187 comments. Neutral.
 …
 ````
 
-Full files: [Markdown](examples/output/pulse-2026-12-05.md) ·
-[HTML report](examples/output/pulse-2026-12-05.html) · [JSON](examples/output/pulse-2026-12-05.json) ·
-[SVG card](examples/output/pulse-2026-12-05.svg).
-
-The digest also contains **Themes this period**, **Notable reviews** (verbatim quotes with links), a per-source
-breakdown, what was filtered out and why, and a README badge:
+It goes on with the rest of the top stories, what reviewers said (verbatim quotes with links), themes, competitor
+moves grouped by competitor, where the mentions came from and what was filtered out, and a README badge:
 
 [![pulse](https://img.shields.io/badge/pulse%20%2830d%29-80%20mentions%20%C2%B7%2048%25%20positive-yellow)](https://github.com/yashkkapilesh/pulse)
+
+Full files: [Markdown](examples/output/pulse-2026-12-05.md), [HTML report](examples/output/pulse-2026-12-05.html),
+[JSON](examples/output/pulse-2026-12-05.json), [SVG card](examples/output/pulse-2026-12-05.svg).
 
 ## Why not Brand24 / Mention / Talkwalker / a Google Alert?
 
@@ -252,7 +267,8 @@ Ideas welcome: [open a "new source" issue](https://github.com/yashkkapilesh/puls
 ## Contributing
 
 Bug reports, new sources, lexicon and theme improvements are all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md)
-for dev setup and the 30-line source template. Tests run fully offline: `python -m pytest`.
+for dev setup and the 30-line source template. Tests run fully offline: `python -m pytest`. To record a terminal
+demo GIF, run `vhs docs/demo.tape` ([vhs](https://github.com/charmbracelet/vhs)).
 
 ## Part of the PM tools family
 
@@ -273,4 +289,6 @@ If pulse saves you a Monday morning, a star on GitHub helps other PMs find it. T
 
 ## License
 
-[MIT](LICENSE) © 2026 yashkkapilesh
+[MIT](LICENSE) © 2026 yashkkapilesh. The reports embed two fonts, both under the SIL Open Font License 1.1:
+Schibsted Grotesk ([licence](src/productpulse/assets/fonts/OFL-SchibstedGrotesk.txt)) and JetBrains Mono
+([licence](src/productpulse/assets/fonts/OFL-JetBrainsMono.txt)).
